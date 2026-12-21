@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ForestRacks » Fiabilité à Petit Prix",
-    "description": "Serveurs haute performance, support exceptionnel et emplacements stratégiques mondiaux—le tout à des prix compétitifs. Arrêtez de surpayer pour l'hébergement. Choisissez ForestRacks."
+    "title": "ForestRacks | Hébergement d'Entreprise et Services Managés",
+    "description": "Hébergement d'entreprise, infrastructure pour MSP et solutions sur mesure adaptées à vos exigences de conformité, de performance et de disponibilité. Choisissez ForestRacks."
   },
   "banner": {
     "message": "Certains serveurs fonctionnent avec des performances dégradées. Notre équipe travaille sur un correctif.",
@@ -117,10 +117,10 @@
     }
   },
   "home": {
-    "get_started": "Commencer",
-    "enterprise_hosting": "Hébergement Entreprise",
+    "get_started": "Découvrir nos Solutions",
+    "enterprise_hosting": "Infrastructure d'Entreprise et Services Managés",
     "contact_sales": "Contacter les Ventes",
-    "hero_description": "ForestRacks est un fournisseur d'hébergement de serveurs de niveau entreprise mondialement reconnu, offrant une fiabilité et une accessibilité inégalées tout en plaçant la satisfaction client au cœur de tout ce que nous faisons.",
+    "hero_description": "Hébergement, services managés et infrastructure sur mesure reconnus dans le monde entier, pour les entreprises et les fournisseurs de services managés. Conçus autour de vos exigences de performance, de disponibilité et de conformité, avec la satisfaction client au cœur de tout ce que nous faisons.",
     "start_journey": "Commencez Votre Aventure Aujourd'hui"
   },
   "docs": {
@@ -199,7 +199,7 @@
         "backups_q": "Les sauvegardes sont-elles incluses ?",
         "backups_a": "Oui, les serveurs incluent plusieurs emplacements de sauvegarde et vous pouvez configurer la planification des sauvegardes dans le panneau pour enregistrer quotidiennement une copie de votre serveur.",
         "hardware_q": "Quel matériel utilisez-vous ?",
-        "hardware_a": "Configurations modernes avec stockage NVMe, mémoire DDR5 et au minimum une connectivité fibre de 10 Gbps. Bien que nous utilisions principalement des processeurs Ryzen 9 9950X3D et que tous les systèmes répondent à nos normes de performance rigoureuses, les spécifications varient légèrement dans notre parc. Pour des détails matériels spécifiques du serveur qui vous sera attribué, veuillez contacter notre équipe commerciale.",
+        "hardware_a": "Chaque serveur de jeu tourne sur un processeur AMD Ryzen 9 9950X3D : 16 cœurs, jusqu'à 5,7 GHz en boost et 128 Mo de cache L3 avec 3D V-Cache. Chaque nœud l'associe à de la mémoire DDR5, du stockage NVMe et une connectivité fibre d'au moins 10 Gbps. Les ressources CPU sont attribuées par offre, et chaque offre indique les threads CPU inclus.",
         "plan_change_q": "Puis-je changer de forfait plus tard ?",
         "plan_change_a": "Oui, vous pouvez augmenter ou réduire votre forfait de serveur à tout moment depuis le panneau de facturation en quelques clics.",
         "unmetered_q": "Comment les ressources illimitées ou non spécifiées sont-elles gérées ?",

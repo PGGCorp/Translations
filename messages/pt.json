@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ForestRacks » Confiabilidade a Baixo Custo",
-    "description": "Servidores de alto desempenho, suporte excepcional e localizações estratégicas globais—tudo a preços competitivos. Pare de pagar caro por hospedagem. Escolha ForestRacks."
+    "title": "ForestRacks | Hospedagem Empresarial e Serviços Gerenciados",
+    "description": "Hospedagem empresarial, infraestrutura para MSPs e soluções sob medida para seus requisitos de conformidade, desempenho e disponibilidade. Escolha ForestRacks."
   },
   "banner": {
     "message": "Alguns servidores estão com desempenho degradado. Nossa equipe está trabalhando em uma correção.",
@@ -117,10 +117,10 @@
     }
   },
   "home": {
-    "get_started": "Começar Agora",
-    "enterprise_hosting": "Hospedagem Empresarial",
+    "get_started": "Explorar Soluções",
+    "enterprise_hosting": "Infraestrutura Empresarial e Serviços Gerenciados",
     "contact_sales": "Contatar Vendas",
-    "hero_description": "ForestRacks é um provedor de hospedagem de servidores de nível empresarial com confiança global, oferecendo confiabilidade e preços acessíveis incomparáveis, sempre colocando a satisfação do cliente em primeiro lugar em tudo o que fazemos.",
+    "hero_description": "Hospedagem, serviços gerenciados e infraestrutura sob medida com confiança global para empresas e provedores de serviços gerenciados. Projetados em torno dos seus requisitos de desempenho, disponibilidade e conformidade, com a satisfação do cliente no centro de tudo o que fazemos.",
     "start_journey": "Comece Sua Jornada Hoje"
   },
   "docs": {
@@ -199,7 +199,7 @@
         "backups_q": "Backups estão incluídos?",
         "backups_a": "Sim, os servidores incluem múltiplos slots de backup e você pode configurar o agendamento de backups no painel para salvar uma cópia do seu servidor diariamente.",
         "hardware_q": "Qual hardware vocês usam?",
-        "hardware_a": "Configurações modernas com armazenamento NVMe, memória DDR5 e no mínimo conectividade de fibra de 10Gbps. Embora usemos principalmente processadores Ryzen 9 9950X3D e todos os sistemas atendam aos nossos rigorosos padrões de desempenho, as especificações variam ligeiramente em nossa frota. Para detalhes específicos de hardware do servidor que será provisionado para você, entre em contato com nossa equipe de vendas.",
+        "hardware_a": "Todo servidor de jogos roda em um processador AMD Ryzen 9 9950X3D: 16 núcleos, até 5,7 GHz de boost e 128 MB de cache L3 com 3D V-Cache. Cada nó o combina com memória DDR5, armazenamento NVMe e conectividade de fibra de 10Gbps ou mais. Os recursos de CPU são alocados por plano, e cada plano informa os threads de CPU incluídos.",
         "plan_change_q": "Posso mudar meu plano depois?",
         "plan_change_a": "Sim, você pode fazer upgrade ou downgrade do seu plano de servidor a qualquer momento pelo painel de faturamento com apenas alguns cliques.",
         "unmetered_q": "Como os recursos ilimitados ou não especificados são tratados?",

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ForestRacks » Zuverlässigkeit zu günstigen Preisen",
-    "description": "Hochleistungsserver, außergewöhnlicher Support und strategische globale Standorte – alles zu wettbewerbsfähigen Preisen. Schluss mit überhöhten Hosting-Kosten. Wählen Sie ForestRacks."
+    "title": "ForestRacks | Enterprise-Hosting & Managed Services",
+    "description": "Enterprise-Hosting, MSP-Infrastruktur und individuelle Lösungen für Ihre Compliance-, Leistungs- und Verfügbarkeitsanforderungen. Wählen Sie ForestRacks."
   },
   "banner": {
     "message": "Einige Server laufen mit eingeschränkter Leistung. Unser Team arbeitet an einer Lösung.",
@@ -117,10 +117,10 @@
     }
   },
   "home": {
-    "get_started": "Jetzt starten",
-    "enterprise_hosting": "Enterprise-Hosting",
+    "get_started": "Lösungen entdecken",
+    "enterprise_hosting": "Enterprise-Infrastruktur & Managed Services",
     "contact_sales": "Vertrieb kontaktieren",
-    "hero_description": "ForestRacks ist ein weltweit vertrauenswürdiger Server-Hosting-Anbieter in Unternehmensqualität, der unvergleichliche Zuverlässigkeit und Erschwinglichkeit bietet und dabei die Kundenzufriedenheit in den Mittelpunkt all unserer Tätigkeiten stellt.",
+    "hero_description": "Weltweit vertrauenswürdiges Hosting, Managed Services und individuelle Infrastruktur für Unternehmen und Managed Service Provider. Ausgerichtet auf Ihre Anforderungen an Leistung, Verfügbarkeit und Compliance, mit Kundenzufriedenheit im Mittelpunkt all unserer Tätigkeiten.",
     "start_journey": "Starten Sie noch heute Ihre Reise"
   },
   "docs": {
@@ -199,7 +199,7 @@
         "backups_q": "Sind Backups enthalten?",
         "backups_a": "Ja, Server enthalten mehrere Backup-Slots und Sie können im Panel die Backup-Planung konfigurieren, um täglich eine Kopie Ihres Servers zu speichern.",
         "hardware_q": "Welche Hardware verwenden Sie?",
-        "hardware_a": "Moderne Build-Konfigurationen mit NVMe-Speicher, DDR5-Arbeitsspeicher und mindestens 10-Gbps-Glasfaseranschluss. Während wir hauptsächlich Ryzen 9 9950X3D-Prozessoren verwenden und alle Systeme unsere strengen Leistungsstandards erfüllen, variieren die Spezifikationen in unserer Flotte leicht. Für spezifische Hardware-Details des Servers, auf dem Sie bereitgestellt werden, kontaktieren Sie bitte unser Vertriebsteam.",
+        "hardware_a": "Jeder Gameserver läuft auf einem AMD Ryzen 9 9950X3D-Prozessor: 16 Kerne, bis zu 5,7 GHz Boost-Takt und 128 MB L3-Cache mit 3D V-Cache. Jeder Node kombiniert ihn mit DDR5-Arbeitsspeicher, NVMe-Speicher und mindestens 10-Gbps-Glasfaseranschluss. CPU-Ressourcen werden pro Tarif zugewiesen, und jeder Tarif nennt die enthaltenen CPU-Threads.",
         "plan_change_q": "Kann ich meinen Tarif später ändern?",
         "plan_change_a": "Ja, Sie können Ihren Server-Tarif jederzeit über das Abrechnungs-Panel mit nur wenigen Klicks upgraden oder downgraden.",
         "unmetered_q": "Wie werden unbegrenzte oder nicht spezifizierte Ressourcen behandelt?",

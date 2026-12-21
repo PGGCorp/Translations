@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ForestRacks » Reliability at a Low Cost",
-    "description": "Reliable servers, responsive support, and locations worldwide at competitive prices. Stop overpaying for hosting. Choose ForestRacks."
+    "title": "ForestRacks | Enterprise Hosting & Managed Services",
+    "description": "Enterprise hosting, MSP infrastructure, and custom solutions for your compliance, performance, and availability requirements. Choose ForestRacks."
   },
   "banner": {
     "message": "Some servers are running with degraded performance. Our team is working on a fix.",
@@ -117,10 +117,10 @@
     }
   },
   "home": {
-    "get_started": "Get Started",
-    "enterprise_hosting": "Enterprise Hosting",
+    "get_started": "Explore Solutions",
+    "enterprise_hosting": "Enterprise Infrastructure & Managed Services",
     "contact_sales": "Contact Sales",
-    "hero_description": "ForestRacks is a globally trusted enterprise-grade server hosting provider delivering unmatched reliability and affordability, with customer satisfaction at the core of everything we do.",
+    "hero_description": "Globally trusted hosting, managed services, and custom infrastructure for businesses and managed service providers. Built around your performance, availability, and compliance requirements, with customer satisfaction at the core of everything we do.",
     "start_journey": "Get Started Today"
   },
   "docs": {
@@ -199,7 +199,7 @@
         "backups_q": "Are backups included?",
         "backups_a": "Yes, servers include multiple backup slots and configure backup scheduling in the panel to save a copy of your server daily.",
         "hardware_q": "What hardware do you use?",
-        "hardware_a": "Build configurations use NVMe storage, DDR5 memory, and 10Gbps+ fiber connectivity. We primarily use Ryzen 9 9950X3D processors, though specifications vary slightly across our fleet. For the specific hardware of the server you will be provisioned on, please contact our sales team.",
+        "hardware_a": "Every game server runs on an AMD Ryzen 9 9950X3D processor: 16 cores, up to 5.7 GHz boost, and 128 MB of L3 cache with 3D V-Cache. Each node pairs it with DDR5 memory, NVMe storage, and 10Gbps+ fiber connectivity. CPU resources are allocated per plan, and each plan lists its included CPU threads.",
         "plan_change_q": "Can I change my plan later?",
         "plan_change_a": "Yes, you can upgrade or downgrade your server plan anytime from the billing panel with just a couple clicks.",
         "unmetered_q": "How are unmetered or unspecified resources handled?",
