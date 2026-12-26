@@ -118,9 +118,9 @@
   },
   "home": {
     "get_started": "Explore Solutions",
-    "enterprise_hosting": "Enterprise Infrastructure & Managed Services",
+    "enterprise_hosting": "Enterprise Hosting",
     "contact_sales": "Contact Sales",
-    "hero_description": "Globally trusted hosting, managed services, and custom infrastructure for businesses and managed service providers. Built around your performance, availability, and compliance requirements, with customer satisfaction at the core of everything we do.",
+    "hero_description": "Enterprise datacenter and managed services, from bare metal to networking, tailored to compliance needs. More than a decade of enterprise infrastructure experience and high client satisfaction.",
     "start_journey": "Get Started Today"
   },
   "docs": {
