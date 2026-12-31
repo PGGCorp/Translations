@@ -121,7 +121,30 @@
     "enterprise_hosting": "企业基础设施与托管服务",
     "contact_sales": "联系销售",
     "hero_description": "全球信赖的主机托管、托管服务与定制基础设施,服务于企业和托管服务提供商。围绕您的性能、可用性与合规要求构建,并将客户满意度置于我们所做一切的核心。",
-    "start_journey": "今天开始您的旅程"
+    "start_journey": "今天开始您的旅程",
+    "features": {
+      "compliance": {
+        "title": "合规与定制方案",
+        "description": "提供托管服务、定制基础设施和技术咨询，满足安全、合规与业务需求。"
+      },
+      "optimization": {
+        "title": "性能与可用性",
+        "description": "采用现代高性能硬件，持续监测性能、可用性和运行时间。"
+      },
+      "hardware": {
+        "title": "基础设施稳定性",
+        "description": "高可用故障转移选项和每日备份支持跨数据中心扩展，帮助应对服务中断。"
+      },
+      "install": {
+        "title": "部署管理",
+        "description": "直接掌控基础设施和部署，管理资源配置、资源分配和运营。"
+      },
+      "network": {
+        "title": "对等互联与连接",
+        "description": "通过主要互联网交换中心的对等互联，降低应用与外部网络提供商之间的延迟。"
+      }
+    },
+    "features_description": "从单个应用到专用环境，我们通过基础设施监控、直接连接和部署管理支持您的业务运营。"
   },
   "docs": {
     "on_this_page": "本页内容",
@@ -193,13 +216,13 @@
         "player_slots_q": "你们限制玩家位数吗?",
         "player_slots_a": "玩家数量取决于您的套餐。虽然您可以将限制更改为游戏支持的任何值,但我们的基础套餐支持较少的玩家,而高级套餐可以容纳更多玩家。",
         "uptime_q": "服务器是否全天候在线?",
-        "uptime_a": "是的,无论您选择哪种套餐,所有服务器都在可靠的数据中心运行,并提供正常运行时间保证。",
+        "uptime_a": "游戏服务器专为全天候运行而设计。发生故障时，我们可能会在其他节点上恢复您的服务器。",
         "custom_start_q": "我可以使用自己的启动文件吗?",
         "custom_start_a": "是的,您可以通过我们的控制面板上传并运行自定义可执行文件,以实现完全的服务器自定义。",
         "backups_q": "包含备份吗?",
         "backups_a": "是的,服务器包含多个备份位,您可以在面板中配置备份计划,每天保存服务器副本。",
         "hardware_q": "你们使用什么硬件?",
-        "hardware_a": "每台游戏服务器都运行在 AMD Ryzen 9 9950X3D 处理器上:16 核心,最高 5.7 GHz 加速频率,128 MB L3 缓存(含 3D V-Cache)。每个节点均配备 DDR5 内存、NVMe 存储以及至少 10Gbps 光纤连接。CPU 资源按套餐分配,每个套餐均列明所含的 CPU 线程数。",
+        "hardware_a": "AMD Ryzen 9 9950X3D 处理器（16 核心，最高加速频率 5.7 GHz，配备 128 MB L3 缓存，含 3D V-Cache）搭配 DDR5 内存、NVMe 存储和至少 10 Gbps 的光纤连接，是我们游戏服务器节点的标准配置。CPU 资源按套餐分配,每个套餐均列明所含的 CPU 线程数。",
         "plan_change_q": "我以后可以更改套餐吗?",
         "plan_change_a": "是的,您可以随时从计费面板升级或降级您的服务器套餐,只需点击几下即可。",
         "unmetered_q": "如何处理无限量或未指定的资源?",
@@ -252,6 +275,218 @@
       "monthly": "月付",
       "quarterly": "季付",
       "annually": "年付"
+    },
+    "hardware": {
+      "description": "AMD Ryzen 9 9950X3D 为我们的标准应用和游戏服务器节点提供算力。所列规格适用于整个处理器。您的套餐决定服务器分配到的 CPU 线程数。",
+      "boost": {
+        "title": "最高加速频率 5.7 GHz",
+        "description": "分配的 CPU 线程运行在最高加速频率为 5.7 GHz 的核心上，适合单线程游戏循环和插件。"
+      },
+      "cache": {
+        "title": "3D V-Cache",
+        "description": "芯片上堆叠的 64 MB 缓存可将游戏世界状态保存在核心附近，在服务器满员时保持稳定的游戏刻速率。"
+      },
+      "platform": {
+        "title": "统一的标准平台",
+        "description": "所有套餐均使用同款高性能处理器。更高级的套餐包含更多 CPU 线程。"
+      },
+      "memory_description": "标准节点配备高带宽内存",
+      "storage_description": "快速加载、保存和备份游戏世界",
+      "network_description": "每个节点均配备上行链路",
+      "protection_description": "每台服务器均包含",
+      "cache_description": "包含 64 MB 3D V-Cache"
+    },
+    "configuration": {
+      "game_location": "为您和玩家选择最合适的位置！",
+      "server_software": "选择您偏好的服务器软件",
+      "discord_location": "选择能降低 Discord API 延迟的位置！",
+      "bot_language": "选择机器人的编程语言",
+      "database_location": "为数据库选择最佳位置！",
+      "server_release": "选择您偏好的服务器发行类型",
+      "select_option": "选择一个选项"
+    },
+    "marketplace": {
+      "description": "一键部署喜爱的应用，包含优化配置和自动更新。",
+      "og_description": "可靠的服务器、快速支持和遍布全球的服务器位置，价格合理。"
+    },
+    "features_description": "了解我们提供的功能。",
+    "server_types_description": "您可以在控制面板中轻松安装多种服务器类型。",
+    "minecraft_budget_description": "刚刚起步或运行小型服务器？入门内存套餐每月 1.49 美元起。您也可以咨询我们的团队，寻找最经济的配置。",
+    "discord_runtimes": {
+      "nodejs": "Discord 机器人的 JavaScript 运行环境",
+      "python": "常用于开发 Discord 机器人的语言",
+      "java": "适用于 Discord 机器人的 JVM 语言"
+    },
+    "feature_descriptions": {
+      "admin_tools": "管理玩家和服务器设置的管理工具",
+      "ddos_protection": "DDoS 过滤有助于减轻攻击影响",
+      "real_time_console": "通过完整的控制台访问权限随时随地监控和管理服务器",
+      "world_backup_system": "通过频繁的自动备份和便捷恢复保护服务器",
+      "game_optimization": "针对每款游戏调整服务器设置，在高负载下保持稳定的游戏刻速率。",
+      "rcon_access": "通过完整的 RCON 访问权限随时随地监控和管理服务器",
+      "mod_support": "完整集成 Steam 创意工坊，轻松管理模组",
+      "database_infrastructure": "我们负责维护硬件和主机系统，您负责管理数据库及其中的数据",
+      "plan_scaling": "数据库需要更多资源时可升级套餐",
+      "host_monitoring": "我们全天候监测主机基础设施",
+      "security_compliance": "存储和传输时均加密。",
+      "optimization": "根据工作负载优化查询和索引。",
+      "file_manager": "轻点几下即可浏览、上传和配置文件。",
+      "daily_backups": "每日自动备份网站，请另外保存重要数据的副本",
+      "website_ddos_protection": "过滤有助于减轻恶意攻击的影响",
+      "minecraft_ddos_protection": "内置 DDoS 过滤有助于减轻攻击影响。",
+      "minecraft_modern_hardware": "NVMe 存储和 DDR5 内存。"
+    },
+    "catalog": {
+      "minecraft": {
+        "description": "高端 Minecraft Java 服务器托管，支持自动配置、Bukkit、Spigot、Paper 和 Forge 模组、DDoS 防护及自动备份。"
+      },
+      "wordpress": {
+        "description": "适用于网站和博客的热门内容管理系统"
+      },
+      "discord-bot": {
+        "description": "支持多种编程语言的 Discord 机器人托管"
+      },
+      "mariadb": {
+        "description": "兼容 MySQL 的增强型关系数据库"
+      },
+      "postgres": {
+        "description": "先进的开源关系数据库"
+      },
+      "redis": {
+        "description": "适用于缓存、键值存储和实时应用的内存数据库"
+      },
+      "rust": {
+        "description": "高端 Rust 专用服务器托管，支持 Oxide 和 Carbon 模组、定时重置、RCON 访问及 DDoS 防护，适合生存游戏社区。"
+      },
+      "hytale": {
+        "description": "Hytale 专用服务器托管，支持模组和自定义内容工具，适合方块冒险和创意建造。"
+      },
+      "unturned": {
+        "description": "Unturned 专用服务器托管，支持创意工坊模组和自定义地图，为免费僵尸生存冒险提供稳定性能。"
+      },
+      "scpsl": {
+        "description": "SCP: Secret Laboratory 服务器托管，支持 EXILED 插件、自定义配置和多人恐怖收容突破玩法的性能优化。"
+      },
+      "minecraftbedrock": {
+        "description": "Minecraft 基岩版服务器托管，支持 Xbox、PlayStation、Nintendo Switch、移动设备和 Windows 跨平台联机，以及附加包和自动配置。"
+      },
+      "pavlov": {
+        "description": "Pavlov VR 专用服务器托管，支持自定义地图、游戏模式和低延迟虚拟现实对战。"
+      },
+      "custom-website": {
+        "description": "为独特项目量身定制的网站托管"
+      },
+      "eco": {
+        "description": "Eco 专用服务器托管，支持模组和经济系统，优化多人协作建设文明并应对真实生态后果的游戏体验。"
+      },
+      "arma3": {
+        "description": "Arma 3 专用服务器托管，支持丰富模组与任务文件，配备高性能硬件，适合逼真的军事模拟。"
+      },
+      "7daystodie": {
+        "description": "7 Days to Die 专用服务器托管，支持模组和血月优化，以高性能硬件支持僵尸生存和基地建设。"
+      },
+      "beamng": {
+        "description": "BeamMP 专用服务器托管，支持车辆模组、自定义地图及多人驾驶中的软体物理模拟优化。"
+      },
+      "dayz": {
+        "description": "DayZ 专用服务器托管，支持模组和自定义任务，配备高性能硬件，适合末日生存体验。"
+      },
+      "empyrion": {
+        "description": "Empyrion Galactic Survival 服务器托管，支持场景和蓝图共享，针对太空探索和基地建设优化性能。"
+      },
+      "groundbranch": {
+        "description": "Ground Branch 专用服务器托管，支持自定义任务和武器配装。"
+      },
+      "insurgency": {
+        "description": "Insurgency Sandstorm 专用服务器托管，支持模组和自定义游戏模式。"
+      },
+      "openttd": {
+        "description": "OpenTTD 专用服务器托管，支持 NewGRF 和大型地图。"
+      },
+      "scum": {
+        "description": "SCUM 专用服务器托管，支持代谢模拟及车辆生成。"
+      },
+      "sonsoftheforest": {
+        "description": "Sons of the Forest 专用服务器托管，支持模组和自动存档，配备适合合作生存恐怖游戏的高性能硬件。"
+      },
+      "stormworks": {
+        "description": "Stormworks Build and Rescue 服务器托管，支持创意工坊和自定义任务，优化多人载具模拟的物理同步。"
+      },
+      "projectzomboid": {
+        "description": "Project Zomboid 专用服务器托管，支持 Steam 创意工坊模组和沙盒自定义，针对硬核僵尸生存优化性能。"
+      },
+      "palworld": {
+        "description": "Palworld 专用服务器托管，提供大容量内存和自动存档，优化多人收集伙伴和建造基地的体验。"
+      },
+      "vintagestory": {
+        "description": "Vintage Story 专用服务器托管，支持模组和时间稳定性机制，针对沉浸式荒野生存优化性能。"
+      },
+      "cs16": {
+        "description": "Counter-Strike 1.6 专用服务器托管，支持 AMX Mod X、自定义地图和低延迟经典竞技射击对战。"
+      },
+      "ark": {
+        "description": "ARK 专用服务器托管，支持模组和集群，高性能硬件助力恐龙驯服与部落战争。"
+      },
+      "arkascended": {
+        "description": "ARK: Survival Ascended 专用服务器托管，支持模组和集群，高性能硬件助力恐龙驯服与部落战争。"
+      },
+      "tf2": {
+        "description": "TF2 专用服务器托管，支持 SourceMod 插件、自定义地图和低延迟竞技与休闲游戏。"
+      },
+      "valheim": {
+        "description": "Valheim 专用服务器托管，支持 BepInEx 模组和自动备份，为维京生存冒险提供低延迟连接。"
+      },
+      "barotrauma": {
+        "description": "Barotrauma 专用服务器托管，支持模组和自定义潜艇，针对合作潜艇生存恐怖游戏优化性能。"
+      },
+      "gmod": {
+        "description": "GMod 专用服务器托管，支持创意工坊附加包和 DarkRP、TTT 等自定义游戏模式。"
+      },
+      "cs2": {
+        "description": "Counter-Strike 2 专用服务器托管，针对 Source 2 引擎优化，支持自定义创意工坊地图和高刻速率竞技对战。"
+      },
+      "luanti": {
+        "description": "Luanti 专用服务器托管，支持模组和自定义游戏，为免费开源体素沙盒冒险提供可靠性能。"
+      },
+      "spaceengineers": {
+        "description": "Space Engineers 专用服务器托管，支持模组和物理优化，以高性能硬件支持飞船建造与探索。"
+      },
+      "terraria": {
+        "description": "Terraria 专用服务器托管，支持 tModLoader 和自动备份，针对多人沙盒冒险优化性能。"
+      },
+      "satisfactory": {
+        "description": "Satisfactory 专用服务器托管，支持存档管理和模组，配备高性能硬件，适合合作建造工厂。"
+      },
+      "necesse": {
+        "description": "Necesse 专用服务器托管，支持模组和定居点管理，针对多人求生与制作优化性能。"
+      },
+      "stardewvalley": {
+        "description": "Stardew Valley 专用服务器托管，支持 SMAPI 模组和合作农场存档，为多人农场冒险提供稳定性能。"
+      },
+      "scp5k": {
+        "description": "SCP: 5K 专用服务器托管，支持自定义场景和战术配装，针对团队恐怖射击任务优化性能。"
+      },
+      "vrising": {
+        "description": "V Rising 专用服务器托管，支持自定义城堡与 PvP/PvE 模式，适合建立吸血鬼帝国。"
+      },
+      "conanexiles": {
+        "description": "Conan Exiles 专用服务器托管，支持 Steam 创意工坊模组和管理功能，针对残酷生存玩法优化性能。"
+      },
+      "factorio": {
+        "description": "Factorio 多人服务器托管，支持模组和自动存档，以高性能硬件支持大型工厂自动化项目。"
+      },
+      "astroneer": {
+        "description": "Astroneer 专用服务器托管，支持地形变化同步和跨平台联机，针对合作太空探索优化性能。"
+      },
+      "starbound": {
+        "description": "Starbound 专用服务器托管，支持模组和宇宙自动备份，针对星际沙盒冒险优化性能。"
+      },
+      "squad": {
+        "description": "Squad 专用服务器托管，支持 100 名玩家、RCON 访问及自定义地图层，适合战术军事对战。"
+      },
+      "ats": {
+        "description": "American Truck Simulator 车队服务器托管，支持 TruckersMP 和 ProMods，提供稳定的多人卡车驾驶体验。"
+      }
     }
   },
   "dedicated": {
@@ -294,7 +529,35 @@
       "subtitle": "在几分钟内部署您的高性能独立服务器。需要帮助选择?我们的专家随时为您提供帮助。",
       "deploy_now": "立即部署",
       "talk_to_sales": "联系销售"
-    }
+    },
+    "features": {
+      "ddos": {
+        "title": "DDoS 防护",
+        "description": "超过 30 Tbps 的大流量清洗能力，支持自定义 XDP/eBPF 过滤器"
+      },
+      "install": {
+        "title": "15 分钟内完成设置",
+        "description": "通过自动部署系统自动配置资源"
+      },
+      "console": {
+        "title": "完整 root 权限",
+        "description": "全面掌控服务器配置和软件"
+      },
+      "config": {
+        "title": "自定义配置",
+        "description": "按需定制硬件规格"
+      },
+      "support": {
+        "title": "全天候支持",
+        "description": "全天候优先技术支持"
+      },
+      "network": {
+        "title": "优质网络",
+        "description": "连接多个 Tier 1 网络并提供全球对等互联"
+      }
+    },
+    "features_description": "每台服务器均免费包含这些功能",
+    "cta_description": "专用服务器是我们的高端产品。如需更轻量、更经济的方案，请查看 VPS 套餐或联系我们的团队。"
   },
   "vps": {
     "metadata": {
@@ -305,6 +568,31 @@
         "虚拟专用服务器",
         "KVM VPS"
       ]
+    },
+    "faqs": [
+      {
+        "question": "Performance VPS 套餐使用什么硬件？",
+        "answer": "AMD Ryzen 9 9950X3D 处理器搭配 DDR5 内存和 NVMe 存储，是我们 Performance VPS 节点的标准配置。这一组合提供出色的单核性能和低延迟，适合高负载任务。"
+      },
+      {
+        "question": "Value VPS 套餐使用什么硬件？",
+        "answer": "双路 AMD EPYC 或双路 Intel Xeon Gold 处理器搭配 DDR4 内存和 SSD 存储，是我们 Value VPS 节点的常见配置。我们使用 2017 至 2026 年推出的企业级处理器，具体型号视供应情况而定。"
+      },
+      {
+        "question": "Performance VPS 和 Value VPS 有什么区别？",
+        "answer": "如果应用需要快速的单核处理能力和低延迟，可以选择 Performance VPS。Value VPS 在同等预算下提供更多 vCPU 和内存，适合通用工作负载。"
+      },
+      {
+        "question": "各 VPS 系列使用什么内存和存储？",
+        "answer": "Performance VPS 节点标配 DDR5 内存和 NVMe 存储。Value VPS 节点标配 DDR4 内存和 SSD 存储。"
+      }
+    ],
+    "hero_description": "企业级虚拟专用服务器，配备先进硬件、超高速存储和全天候专业支持。",
+    "cta_description": "Performance 系列针对高负载任务进行了优化。如果预算有限，可以联系我们的团队，或在上方的配置器中切换到 Value 系列。",
+    "support_failover": "全天候支持 | 故障转移选项",
+    "series": {
+      "value": "价格实惠的企业级处理器",
+      "performance": "单核性能出色的最新一代处理器"
     }
   },
   "storage": {
@@ -383,7 +671,9 @@
   },
   "locations": {
     "title": "我们的位置",
-    "description": "ForestRacks 在全球范围内运营..."
+    "description": "ForestRacks 在全球范围内运营...",
+    "availability_zone_notice": "每个位置代表一个可用区。服务器将部署在 {primary} 或 {secondary} 等城市，并可能根据可用容量和延迟监测结果在数据中心之间迁移。",
+    "network_monitoring": "网络监控"
   },
   "leftbar": {
     "getting_started": "入门指南",

@@ -121,7 +121,30 @@
     "enterprise_hosting": "エンタープライズインフラとマネージドサービス",
     "contact_sales": "営業担当に問い合わせる",
     "hero_description": "世界中で信頼されるホスティング、マネージドサービス、カスタムインフラを、企業とマネージドサービスプロバイダーに提供します。お客様のパフォーマンス、可用性、コンプライアンスの要件に合わせて構築し、お客様の満足をすべての中心に据えています。",
-    "start_journey": "今日から始めましょう"
+    "start_journey": "今日から始めましょう",
+    "features": {
+      "compliance": {
+        "title": "コンプライアンスと個別対応",
+        "description": "セキュリティ、法令遵守、業務要件に応じた運用代行、専用インフラ、技術コンサルティングを提供します。"
+      },
+      "optimization": {
+        "title": "性能と可用性",
+        "description": "最新の高性能ハードウェアを採用し、性能、可用性、稼働状況を継続的に監視します。"
+      },
+      "hardware": {
+        "title": "安定したインフラ",
+        "description": "高可用性を支えるフェイルオーバーと毎日のバックアップで、複数データセンターへの拡張や障害時の復旧を支援します。"
+      },
+      "install": {
+        "title": "デプロイの管理",
+        "description": "インフラとデプロイを直接制御し、プロビジョニング、リソース、運用を管理できます。"
+      },
+      "network": {
+        "title": "ピアリングと接続性",
+        "description": "主要なインターネット交換拠点でのピアリングにより、アプリと外部ネットワーク事業者間の遅延を抑えます。"
+      }
+    },
+    "features_description": "単一のアプリから専用環境まで、監視されたインフラ、直接接続、デプロイ管理で業務を支えます。"
   },
   "docs": {
     "on_this_page": "このページの内容",
@@ -193,13 +216,13 @@
         "player_slots_q": "プレイヤースロットに制限はありますか?",
         "player_slots_a": "プレイヤー数はプランによって異なります。ゲームがサポートする範囲で制限を変更できますが、ベースプランは少人数向けで、プレミアムプランはより多くのプレイヤーに対応できます。",
         "uptime_q": "サーバーは24時間365日稼働していますか?",
-        "uptime_a": "はい、すべてのサーバーは、プランに関わらず、稼働率保証付きの信頼性の高いデータセンターで稼働しています。",
+        "uptime_a": "ゲームサーバーは24時間稼働を想定しています。障害が発生した場合は、別のノードでサーバーを復旧することがあります。",
         "custom_start_q": "独自の起動ファイルを使用できますか?",
         "custom_start_a": "はい、コントロールパネルからカスタム実行ファイルをアップロードして実行できます。サーバーを完全にカスタマイズできます。",
         "backups_q": "バックアップは含まれていますか?",
         "backups_a": "はい、サーバーには複数のバックアップスロットが含まれており、パネルでバックアップスケジュールを設定して、毎日サーバーのコピーを保存できます。",
         "hardware_q": "どのようなハードウェアを使用していますか?",
-        "hardware_a": "すべてのゲームサーバーはAMD Ryzen 9 9950X3Dプロセッサーで動作します。16コア、最大5.7 GHzのブーストクロック、3D V-Cacheを含む128 MBのL3キャッシュを備えています。各ノードはDDR5メモリ、NVMeストレージ、最低10Gbpsのファイバー接続を組み合わせています。CPUリソースはプランごとに割り当てられ、各プランに含まれるCPUスレッド数を記載しています。",
+        "hardware_a": "AMD Ryzen 9 9950X3Dプロセッサー（16コア、最大5.7 GHzのブーストクロック、3D V-Cacheを含む128 MBのL3キャッシュ）にDDR5メモリ、NVMeストレージ、10 Gbps以上の光ファイバー接続を組み合わせた構成が、当社のゲームサーバーノードの標準仕様です。CPUリソースはプランごとに割り当てられ、各プランに含まれるCPUスレッド数を記載しています。",
         "plan_change_q": "後でプランを変更できますか?",
         "plan_change_a": "はい、請求パネルからいつでもサーバープランをアップグレードまたはダウングレードできます。数回のクリックで完了します。",
         "unmetered_q": "無制限または未指定のリソースはどのように処理されますか?",
@@ -252,6 +275,218 @@
       "monthly": "月額",
       "quarterly": "四半期ごと",
       "annually": "年額"
+    },
+    "hardware": {
+      "description": "AMD Ryzen 9 9950X3Dは、当社のアプリケーションとゲームサーバー向け標準ノードに採用しているプロセッサーです。表示されている仕様はプロセッサー全体のものです。各サーバーに割り当てられるCPUスレッド数はプランによって決まります。",
+      "boost": {
+        "title": "最大5.7 GHzのブースト",
+        "description": "割り当てられたCPUスレッドは最大5.7 GHzまで動作するコアで処理され、シングルスレッドのゲームループやプラグインに適しています。"
+      },
+      "cache": {
+        "title": "3D V-Cache",
+        "description": "チップに積層された64 MBのキャッシュにより、ワールドの状態をコアの近くに保持し、満員時もティックレートを安定させます。"
+      },
+      "platform": {
+        "title": "共通の標準プラットフォーム",
+        "description": "すべてのプランで同じ高性能プロセッサーを使用します。上位プランほど多くのCPUスレッドが割り当てられます。"
+      },
+      "memory_description": "標準ノードに搭載された広帯域メモリ",
+      "storage_description": "ワールドの読み込み、保存、バックアップを高速化",
+      "network_description": "全ノードにアップリンクを搭載",
+      "protection_description": "すべてのサーバーに標準搭載",
+      "cache_description": "64 MBの3D V-Cacheを含む"
+    },
+    "configuration": {
+      "game_location": "プレイヤーに最適なロケーションを選択してください",
+      "server_software": "使用するサーバーソフトウェアを選択してください",
+      "discord_location": "Discord APIへの遅延が少ないロケーションを選択してください",
+      "bot_language": "ボットのプログラミング言語を選択してください",
+      "database_location": "データベースに最適なロケーションを選択してください",
+      "server_release": "サーバーのリリース種別を選択してください",
+      "select_option": "オプションを選択してください"
+    },
+    "marketplace": {
+      "description": "お気に入りのアプリをワンクリックで展開できます。最適化済みの設定と自動更新が含まれます。",
+      "og_description": "信頼性の高いサーバー、迅速なサポート、世界各地のロケーションを手頃な価格で提供します。"
+    },
+    "features_description": "利用できる機能をご覧ください。",
+    "server_types_description": "さまざまな種類のサーバーを管理パネルから簡単にインストールできます。",
+    "minecraft_budget_description": "初めての方や小規模サーバーを運営する方には、月額1.49米ドルからのRAMプランをご用意しています。最も経済的な構成については当社チームにご相談ください。",
+    "discord_runtimes": {
+      "nodejs": "Discordボット用JavaScript実行環境",
+      "python": "Discordボット開発で人気の言語",
+      "java": "Discordボット向けJVM言語"
+    },
+    "feature_descriptions": {
+      "admin_tools": "プレイヤーとサーバー設定の管理ツール",
+      "ddos_protection": "DDoSフィルタリングで攻撃の影響を軽減",
+      "real_time_console": "どこからでもサーバーの監視と管理ができるコンソールアクセス",
+      "world_backup_system": "定期的な自動バックアップと簡単な復元でサーバーを保護",
+      "game_optimization": "高負荷時もティックレートを安定させるゲーム別の設定",
+      "rcon_access": "どこからでもサーバーを監視・管理できるRCONアクセス",
+      "mod_support": "Steam Workshopとの完全な連携でMODを簡単に管理",
+      "database_infrastructure": "ハードウェアとホストシステムは当社が保守し、データベースとデータはお客様が管理します",
+      "plan_scaling": "データベースに追加リソースが必要になったら上位プランに変更できます",
+      "host_monitoring": "ホストのインフラを24時間監視します",
+      "security_compliance": "保存時と転送時に暗号化します。",
+      "optimization": "処理内容に合わせてクエリとインデックスを調整できます。",
+      "file_manager": "数回のクリックでファイルの閲覧、アップロード、設定ができます。",
+      "daily_backups": "サイトを毎日自動バックアップします。重要なデータはお客様側でも保管してください",
+      "website_ddos_protection": "フィルタリングで悪意のある攻撃の影響を軽減",
+      "minecraft_ddos_protection": "標準のDDoSフィルタリングで攻撃の影響を軽減します。",
+      "minecraft_modern_hardware": "NVMeストレージとDDR5 RAM。"
+    },
+    "catalog": {
+      "minecraft": {
+        "description": "Minecraft Java向けプレミアムサーバー。自動セットアップ、Bukkit、Spigot、Paper、ForgeのMOD、DDoS対策、自動バックアップに対応。"
+      },
+      "wordpress": {
+        "description": "ウェブサイトやブログ向けの人気CMS"
+      },
+      "discord-bot": {
+        "description": "複数の言語に対応したDiscordボットホスティング"
+      },
+      "mariadb": {
+        "description": "MySQL互換の高機能リレーショナルデータベース"
+      },
+      "postgres": {
+        "description": "高度なオープンソースのリレーショナルデータベース"
+      },
+      "redis": {
+        "description": "キャッシュ、キーと値の保存、リアルタイムアプリ向けのインメモリデータベース"
+      },
+      "rust": {
+        "description": "Rust専用プレミアムサーバー。OxideとCarbonのMOD、自動ワイプ、RCONアクセス、DDoS対策に対応。"
+      },
+      "hytale": {
+        "description": "Hytale専用サーバー。MODとカスタムコンテンツ制作ツールでブロックの世界を冒険、建築できます。"
+      },
+      "unturned": {
+        "description": "Unturned専用サーバー。WorkshopのMODとカスタムマップに対応し、無料のゾンビサバイバルを快適に楽しめます。"
+      },
+      "scpsl": {
+        "description": "SCP: Secret Laboratoryサーバー。EXILEDプラグイン、カスタム設定、マルチプレイホラー向けの性能最適化に対応。"
+      },
+      "minecraftbedrock": {
+        "description": "Minecraft Bedrockサーバー。Xbox、PlayStation、Nintendo Switch、モバイル、Windows間のクロスプレイ、アドオン、自動セットアップに対応。"
+      },
+      "pavlov": {
+        "description": "Pavlov VR専用サーバー。カスタムマップとゲームモードに対応し、低遅延でVR対戦を楽しめます。"
+      },
+      "custom-website": {
+        "description": "独自のプロジェクトに合わせたウェブホスティング"
+      },
+      "eco": {
+        "description": "Eco専用サーバー。MODと経済システムに対応し、環境への影響を考えながら協力して文明を築くプレイに最適化。"
+      },
+      "arma3": {
+        "description": "Arma 3専用サーバー。多彩なMODとミッションファイルに対応し、リアルな軍事シミュレーション向けの高性能ハードウェアを搭載。"
+      },
+      "7daystodie": {
+        "description": "7 Days to Die専用サーバー。MOD対応、ブラッドムーン向けの最適化、高性能ハードウェアでゾンビから身を守る拠点づくりを支援。"
+      },
+      "beamng": {
+        "description": "BeamMP専用サーバー。車両MOD、カスタムマップ、リアルなソフトボディ物理演算を最適化したマルチプレイに対応。"
+      },
+      "dayz": {
+        "description": "DayZ専用サーバー。MODとカスタムミッションに対応し、終末世界のサバイバル向けの高性能ハードウェアを搭載。"
+      },
+      "empyrion": {
+        "description": "Empyrion Galactic Survivalサーバー。シナリオと設計図の共有に対応し、宇宙探索と基地建設に最適化。"
+      },
+      "groundbranch": {
+        "description": "Ground Branch専用サーバー。カスタムミッションと武器装備の設定に対応。"
+      },
+      "insurgency": {
+        "description": "Insurgency Sandstorm専用サーバー。MODとカスタムゲームモードに対応。"
+      },
+      "openttd": {
+        "description": "OpenTTD専用サーバー。NewGRFと大規模マップに対応。"
+      },
+      "scum": {
+        "description": "SCUM専用サーバー。代謝シミュレーションと車両スポーンに対応。"
+      },
+      "sonsoftheforest": {
+        "description": "Sons of the Forest専用サーバー。MOD、自動セーブ、協力型サバイバルホラー向けの高性能ハードウェアを提供。"
+      },
+      "stormworks": {
+        "description": "Stormworks Build and Rescueサーバー。Workshop、カスタムミッション、マルチプレイの車両シミュレーション向けの物理同期最適化に対応。"
+      },
+      "projectzomboid": {
+        "description": "Project Zomboid専用サーバー。Steam WorkshopのMOD、サンドボックス設定、ハードなゾンビサバイバル向けの最適化に対応。"
+      },
+      "palworld": {
+        "description": "Palworld専用サーバー。大容量RAMと自動セーブを備え、仲間とパルを集めて基地を築くプレイに最適化。"
+      },
+      "vintagestory": {
+        "description": "Vintage Story専用サーバー。MOD、時間安定性の仕組み、荒野でのサバイバル向けの最適化に対応。"
+      },
+      "cs16": {
+        "description": "Counter-Strike 1.6専用サーバー。AMX Mod X、カスタムマップ、低遅延のクラシックな対戦FPSに対応。"
+      },
+      "ark": {
+        "description": "ARK専用サーバー。MOD、クラスター、恐竜のテイムと部族間の戦いに適した高性能ハードウェアを提供。"
+      },
+      "arkascended": {
+        "description": "ARK: Survival Ascended専用サーバー。MOD、クラスター、恐竜のテイムと部族間の戦いに適した高性能ハードウェアを提供。"
+      },
+      "tf2": {
+        "description": "TF2専用サーバー。SourceModプラグインとカスタムマップに対応し、競技・カジュアル対戦を低遅延で楽しめます。"
+      },
+      "valheim": {
+        "description": "Valheim専用サーバー。BepInExのMODと自動バックアップに対応し、低遅延でバイキングの冒険を楽しめます。"
+      },
+      "barotrauma": {
+        "description": "Barotrauma専用サーバー。MODとカスタム潜水艦に対応し、協力型の潜水艦サバイバルホラーに最適化。"
+      },
+      "gmod": {
+        "description": "GMod専用サーバー。WorkshopのアドオンやDarkRP、TTTなどのカスタムゲームモードに対応。"
+      },
+      "cs2": {
+        "description": "Counter-Strike 2専用サーバー。Source 2の最適化、Workshopのカスタムマップ、高ティックレートの競技プレイに対応。"
+      },
+      "luanti": {
+        "description": "Luanti専用サーバー。MODやカスタムゲームに対応し、無料のオープンソースのボクセルサンドボックスを快適にプレイ。"
+      },
+      "spaceengineers": {
+        "description": "Space Engineers専用サーバー。MOD、物理演算の最適化、宇宙船建造と探索向けの高性能ハードウェアを提供。"
+      },
+      "terraria": {
+        "description": "Terraria専用サーバー。tModLoaderと自動バックアップに対応し、マルチプレイのサンドボックス冒険に最適化。"
+      },
+      "satisfactory": {
+        "description": "Satisfactory専用サーバー。セーブ管理、MOD、協力して工場を建設するための高性能ハードウェアを提供。"
+      },
+      "necesse": {
+        "description": "Necesse専用サーバー。MODと集落管理に対応し、マルチプレイのサバイバルとクラフトに最適化。"
+      },
+      "stardewvalley": {
+        "description": "Stardew Valley専用サーバー。SMAPIのMODと協力農場のセーブに対応し、安定したマルチプレイを提供。"
+      },
+      "scp5k": {
+        "description": "SCP: 5K専用サーバー。カスタムシナリオと戦術装備に対応し、チームでのホラーFPS任務に最適化。"
+      },
+      "vrising": {
+        "description": "V Rising専用サーバー。城のカスタマイズとPvP/PvEモードに対応し、吸血鬼の帝国づくりを楽しめます。"
+      },
+      "conanexiles": {
+        "description": "Conan Exiles専用サーバー。Steam WorkshopのMODと管理機能に対応し、過酷なサバイバルに最適化。"
+      },
+      "factorio": {
+        "description": "Factorioマルチプレイサーバー。MOD、自動セーブ、大規模な工場自動化向けの高性能ハードウェアを提供。"
+      },
+      "astroneer": {
+        "description": "Astroneer専用サーバー。地形変形の同期とクロスプレイに対応し、協力して宇宙を探索するプレイに最適化。"
+      },
+      "starbound": {
+        "description": "Starbound専用サーバー。MODと宇宙の自動バックアップに対応し、星間サンドボックス冒険に最適化。"
+      },
+      "squad": {
+        "description": "Squad専用サーバー。100人までのプレイ、RCONアクセス、戦術的な軍事戦闘向けカスタムレイヤーに対応。"
+      },
+      "ats": {
+        "description": "American Truck Simulatorのコンボイサーバー。TruckersMPとProModsに対応し、安定したマルチプレイを提供。"
+      }
     }
   },
   "dedicated": {
@@ -294,7 +529,35 @@
       "subtitle": "数分で高性能専用サーバーをデプロイします。選択にお困りですか?エキスパートがサポートいたします。",
       "deploy_now": "今すぐデプロイ",
       "talk_to_sales": "営業担当と話す"
-    }
+    },
+    "features": {
+      "ddos": {
+        "title": "DDoS対策",
+        "description": "30 Tbpsを超える大容量のトラフィック除去能力とカスタムXDP/eBPFフィルターへの対応"
+      },
+      "install": {
+        "title": "15分でセットアップ",
+        "description": "自動デプロイシステムによる自動プロビジョニング"
+      },
+      "console": {
+        "title": "完全なrootアクセス",
+        "description": "サーバー設定とソフトウェアを自由に管理"
+      },
+      "config": {
+        "title": "構成のカスタマイズ",
+        "description": "要件に応じてハードウェア構成を変更"
+      },
+      "support": {
+        "title": "24時間365日サポート",
+        "description": "いつでも利用できる優先技術サポート"
+      },
+      "network": {
+        "title": "プレミアムネットワーク",
+        "description": "複数のTier 1回線と世界各地でのピアリング"
+      }
+    },
+    "features_description": "すべてのサーバーでこれらの機能を追加料金なしで利用できます",
+    "cta_description": "専用サーバーは当社の最上位プランです。より小規模で手頃な構成をご希望の場合は、VPSプランをご覧になるか当社チームにご相談ください。"
   },
   "vps": {
     "metadata": {
@@ -305,6 +568,31 @@
         "仮想プライベートサーバー",
         "KVM VPS"
       ]
+    },
+    "faqs": [
+      {
+        "question": "Performance VPSで使われるハードウェアは何ですか？",
+        "answer": "AMD Ryzen 9 9950X3Dプロセッサー、DDR5メモリ、NVMeストレージの組み合わせが、当社のPerformance VPSノードの標準構成です。高負荷の処理にも対応できる高いコア単位の性能と低レイテンシを実現します。"
+      },
+      {
+        "question": "Value VPSで使われるハードウェアは何ですか？",
+        "answer": "Value VPSノードでは、AMD EPYCまたはIntel Xeon Goldを2基搭載し、DDR4メモリとSSDストレージを組み合わせる構成が一般的です。2017年から2026年に登場した企業向けプロセッサーを使用し、モデルは在庫状況によって異なります。"
+      },
+      {
+        "question": "Performance VPSとValue VPSの違いは何ですか？",
+        "answer": "コア単位の処理速度と低レイテンシを重視する場合はPerformance VPSがおすすめです。Value VPSは同じ予算でより多くのvCPUとメモリを利用でき、汎用的な用途に適しています。"
+      },
+      {
+        "question": "各VPSシリーズのメモリとストレージは何ですか？",
+        "answer": "Performance VPSノードはDDR5メモリとNVMeストレージが標準です。Value VPSノードはDDR4メモリとSSDストレージが標準です。"
+      }
+    ],
+    "hero_description": "最新のハードウェアと高速ストレージに、24時間365日の専門サポートが付いた企業向けVPSです。",
+    "cta_description": "Performanceシリーズは負荷の高い処理に最適です。予算を抑えたい場合は、当社チームに相談するか、上の設定画面でValueシリーズに切り替えてください。",
+    "support_failover": "24時間365日サポート | フェイルオーバーの選択肢",
+    "series": {
+      "value": "企業向けプロセッサーを手頃な価格で提供",
+      "performance": "最新世代のプロセッサーで高いコア単位の性能を実現"
     }
   },
   "storage": {
@@ -383,7 +671,9 @@
   },
   "locations": {
     "title": "拠点",
-    "description": "ForestRacksはグローバルに展開しています..."
+    "description": "ForestRacksはグローバルに展開しています...",
+    "availability_zone_notice": "各ロケーションはアベイラビリティゾーンです。サーバーは{primary}や{secondary}などの都市に設置され、空き状況やレイテンシの測定結果に応じて別のデータセンターに移動することがあります。",
+    "network_monitoring": "ネットワーク監視"
   },
   "leftbar": {
     "getting_started": "はじめに",

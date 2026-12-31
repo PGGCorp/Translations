@@ -121,7 +121,30 @@
     "enterprise_hosting": "엔터프라이즈 인프라 및 관리형 서비스",
     "contact_sales": "영업팀 문의",
     "hero_description": "전 세계에서 신뢰받는 호스팅, 관리형 서비스, 맞춤형 인프라를 기업과 관리형 서비스 제공업체에 제공합니다. 성능, 가용성, 규정 준수 요구 사항에 맞춰 구축되며, 고객 만족을 모든 업무의 중심에 둡니다.",
-    "start_journey": "오늘 여정을 시작하세요"
+    "start_journey": "오늘 여정을 시작하세요",
+    "features": {
+      "compliance": {
+        "title": "규정 준수 및 맞춤 솔루션",
+        "description": "보안, 규정 준수 및 비즈니스 요구 사항에 맞춘 관리형 서비스, 맞춤 인프라 및 기술 컨설팅을 제공합니다."
+      },
+      "optimization": {
+        "title": "성능 및 가용성",
+        "description": "최신 고성능 하드웨어를 사용하고 성능, 가용성, 가동 시간을 지속적으로 모니터링합니다."
+      },
+      "hardware": {
+        "title": "안정적인 인프라",
+        "description": "고가용성 장애 조치 옵션과 일일 백업으로 여러 데이터 센터에 걸친 확장과 중단 시 복구를 지원합니다."
+      },
+      "install": {
+        "title": "배포 관리",
+        "description": "인프라와 배포를 직접 제어하며 프로비저닝, 리소스 및 운영을 관리하세요."
+      },
+      "network": {
+        "title": "피어링 및 연결",
+        "description": "주요 인터넷 교환 지점에서의 피어링으로 애플리케이션과 외부 네트워크 사업자 사이의 지연 시간을 줄입니다."
+      }
+    },
+    "features_description": "개별 애플리케이션부터 전용 환경까지, 모니터링되는 인프라와 직접 연결, 배포 관리로 운영을 지원합니다."
   },
   "docs": {
     "on_this_page": "이 페이지에서",
@@ -193,13 +216,13 @@
         "player_slots_q": "플레이어 슬롯을 제한하나요?",
         "player_slots_a": "플레이어 수는 요금제에 따라 다릅니다. 게임에서 지원하는 모든 제한으로 변경할 수 있지만, 기본 요금제는 더 적은 플레이어를 지원하고 프리미엄 요금제는 더 많은 플레이어를 처리할 수 있습니다.",
         "uptime_q": "서버가 24시간 온라인 상태인가요?",
-        "uptime_a": "네, 모든 서버는 요금제에 관계없이 가동 시간 보장이 있는 신뢰할 수 있는 데이터센터에서 운영됩니다.",
+        "uptime_a": "게임 서버는 24시간 운영할 수 있도록 설계되었습니다. 장애가 발생하면 다른 노드에서 서버를 복구할 수 있습니다.",
         "custom_start_q": "자체 시작 파일을 사용할 수 있나요?",
         "custom_start_a": "네, 제어판을 통해 사용자 지정 실행 파일을 업로드하고 실행하여 서버를 완전히 사용자 지정할 수 있습니다.",
         "backups_q": "백업이 포함되나요?",
         "backups_a": "네, 서버에는 여러 백업 슬롯이 포함되어 있으며 패널에서 백업 일정을 구성하여 매일 서버 복사본을 저장할 수 있습니다.",
         "hardware_q": "어떤 하드웨어를 사용하나요?",
-        "hardware_a": "모든 게임 서버는 AMD Ryzen 9 9950X3D 프로세서에서 실행됩니다. 16코어, 최대 5.7 GHz 부스트 클럭, 3D V-Cache를 포함한 128 MB L3 캐시를 갖추고 있습니다. 각 노드는 DDR5 메모리, NVMe 스토리지, 최소 10Gbps 광섬유 연결과 함께 구성됩니다. CPU 리소스는 요금제별로 할당되며, 각 요금제에 포함된 CPU 스레드 수가 명시되어 있습니다.",
+        "hardware_a": "AMD Ryzen 9 9950X3D 프로세서(16코어, 최대 5.7 GHz 부스트 클럭, 3D V-Cache를 포함한 128 MB L3 캐시)와 DDR5 메모리, NVMe 스토리지, 10 Gbps 이상의 광섬유 연결이 저희 게임 서버 노드의 표준 사양입니다. CPU 리소스는 요금제별로 할당되며, 각 요금제에 포함된 CPU 스레드 수가 명시되어 있습니다.",
         "plan_change_q": "나중에 요금제를 변경할 수 있나요?",
         "plan_change_a": "네, 청구 패널에서 클릭 몇 번으로 언제든지 서버 요금제를 업그레이드하거나 다운그레이드할 수 있습니다.",
         "unmetered_q": "무제한 또는 지정되지 않은 리소스는 어떻게 처리되나요?",
@@ -252,6 +275,218 @@
       "monthly": "월간",
       "quarterly": "분기",
       "annually": "연간"
+    },
+    "hardware": {
+      "description": "AMD Ryzen 9 9950X3D는 저희 애플리케이션 및 게임 서버용 표준 노드에 사용됩니다. 표시된 사양은 프로세서 전체에 해당합니다. 서버에 할당되는 CPU 스레드 수는 요금제에 따라 결정됩니다.",
+      "boost": {
+        "title": "최대 5.7 GHz 부스트",
+        "description": "할당된 CPU 스레드는 최대 5.7 GHz까지 동작하는 코어에서 실행되어 단일 스레드 게임 루프와 플러그인에 적합합니다."
+      },
+      "cache": {
+        "title": "3D V-Cache",
+        "description": "칩에 적층된 64 MB 캐시가 코어 가까이에 월드 상태를 유지해 서버가 가득 차도 틱 속도를 안정적으로 유지합니다."
+      },
+      "platform": {
+        "title": "공통 표준 플랫폼",
+        "description": "모든 요금제에 같은 고성능 프로세서를 사용합니다. 상위 요금제에는 더 많은 CPU 스레드가 포함됩니다."
+      },
+      "memory_description": "표준 노드의 고대역폭 메모리",
+      "storage_description": "빠른 월드 로딩, 저장 및 백업",
+      "network_description": "모든 노드에 업링크 제공",
+      "protection_description": "모든 서버에 포함",
+      "cache_description": "64 MB 3D V-Cache 포함"
+    },
+    "configuration": {
+      "game_location": "플레이어와 나에게 가장 적합한 위치를 선택하세요!",
+      "server_software": "원하는 서버 소프트웨어를 선택하세요",
+      "discord_location": "Discord API 지연 시간이 가장 낮은 위치를 선택하세요!",
+      "bot_language": "봇의 프로그래밍 언어를 선택하세요",
+      "database_location": "데이터베이스에 가장 적합한 위치를 선택하세요!",
+      "server_release": "원하는 서버 릴리스 유형을 선택하세요",
+      "select_option": "옵션을 선택하세요"
+    },
+    "marketplace": {
+      "description": "원하는 애플리케이션을 한 번의 클릭으로 배포하세요. 최적화된 설정과 자동 업데이트가 포함됩니다.",
+      "og_description": "안정적인 서버와 신속한 지원, 전 세계 서버 위치를 합리적인 가격으로 제공합니다."
+    },
+    "features_description": "제공되는 기능을 살펴보세요.",
+    "server_types_description": "관리 패널에서 다양한 서버 유형을 쉽게 설치할 수 있습니다.",
+    "minecraft_budget_description": "처음 시작하거나 소규모 서버를 운영하시나요? 기본 RAM 요금제는 월 1.49달러부터입니다. 가장 저렴한 구성은 저희 팀에 문의하세요.",
+    "discord_runtimes": {
+      "nodejs": "Discord 봇용 JavaScript 런타임",
+      "python": "Discord 봇 개발에 널리 쓰이는 언어",
+      "java": "Discord 봇용 JVM 언어"
+    },
+    "feature_descriptions": {
+      "admin_tools": "플레이어 및 서버 설정 관리 도구",
+      "ddos_protection": "DDoS 필터링으로 공격의 영향 완화",
+      "real_time_console": "어디서든 서버를 모니터링하고 관리할 수 있는 전체 콘솔 액세스",
+      "world_backup_system": "자동 백업과 간편한 복원으로 서버 보호",
+      "game_optimization": "부하가 높아도 틱 속도를 안정적으로 유지하도록 게임별 설정 최적화",
+      "rcon_access": "어디서든 서버를 모니터링하고 관리할 수 있는 전체 RCON 액세스",
+      "mod_support": "Steam Workshop 연동으로 모드를 간편하게 관리",
+      "database_infrastructure": "하드웨어와 호스트 시스템은 저희가 유지 관리하며 데이터베이스와 데이터는 고객이 관리합니다",
+      "plan_scaling": "데이터베이스에 더 많은 리소스가 필요하면 상위 요금제로 전환하세요",
+      "host_monitoring": "호스트 인프라를 연중무휴 모니터링합니다",
+      "security_compliance": "저장 및 전송 시 암호화합니다.",
+      "optimization": "워크로드에 맞게 쿼리와 인덱스를 최적화하세요.",
+      "file_manager": "몇 번의 클릭으로 파일을 탐색하고 업로드하고 설정하세요.",
+      "daily_backups": "매일 사이트를 자동 백업합니다. 중요한 데이터는 별도로 보관하세요",
+      "website_ddos_protection": "필터링으로 악의적인 공격의 영향 완화",
+      "minecraft_ddos_protection": "기본 제공되는 DDoS 필터링으로 공격의 영향을 줄입니다.",
+      "minecraft_modern_hardware": "NVMe 스토리지와 DDR5 RAM."
+    },
+    "catalog": {
+      "minecraft": {
+        "description": "Minecraft Java 프리미엄 서버 호스팅으로 자동 설정, Bukkit, Spigot, Paper, Forge 모드, DDoS 보호 및 자동 백업을 지원합니다."
+      },
+      "wordpress": {
+        "description": "웹사이트와 블로그용 인기 CMS"
+      },
+      "discord-bot": {
+        "description": "여러 프로그래밍 언어를 지원하는 Discord 봇 호스팅"
+      },
+      "mariadb": {
+        "description": "MySQL과 호환되는 향상된 관계형 데이터베이스"
+      },
+      "postgres": {
+        "description": "고급 오픈 소스 관계형 데이터베이스"
+      },
+      "redis": {
+        "description": "캐싱, 키-값 저장 및 실시간 앱용 인메모리 데이터베이스"
+      },
+      "rust": {
+        "description": "Rust 프리미엄 전용 서버 호스팅으로 Oxide 및 Carbon 모드, 자동 초기화 예약, RCON 액세스와 DDoS 보호를 지원합니다."
+      },
+      "hytale": {
+        "description": "Hytale 전용 서버에서 모드와 맞춤 콘텐츠 도구로 블록 세계를 탐험하고 건축하세요."
+      },
+      "unturned": {
+        "description": "Unturned 전용 서버에서 Workshop 모드, 맞춤 지도와 안정적인 성능으로 무료 좀비 생존 모험을 즐기세요."
+      },
+      "scpsl": {
+        "description": "SCP: Secret Laboratory 서버에서 EXILED 플러그인, 맞춤 설정과 최적화된 멀티플레이 공포 게임을 지원합니다."
+      },
+      "minecraftbedrock": {
+        "description": "Minecraft Bedrock 서버에서 Xbox, PlayStation, Nintendo Switch, 모바일 및 Windows 간 크로스플레이, 애드온과 자동 설정을 지원합니다."
+      },
+      "pavlov": {
+        "description": "Pavlov VR 전용 서버에서 맞춤 지도, 게임 모드와 낮은 지연 시간으로 가상 현실 전투를 지원합니다."
+      },
+      "custom-website": {
+        "description": "독특한 프로젝트를 위한 맞춤형 웹 호스팅"
+      },
+      "eco": {
+        "description": "Eco 전용 서버에서 모드, 경제 시스템과 최적화된 성능으로 생태계에 영향을 주는 문명을 함께 건설하세요."
+      },
+      "arma3": {
+        "description": "Arma 3 전용 서버에서 다양한 모드, 임무 파일 호스팅과 고성능 하드웨어로 현실적인 군사 시뮬레이션을 즐기세요."
+      },
+      "7daystodie": {
+        "description": "7 Days to Die 전용 서버에서 모드, 블러드 문 최적화와 고성능 하드웨어로 기지를 건설하고 좀비에 맞서세요."
+      },
+      "beamng": {
+        "description": "BeamMP 전용 서버에서 차량 모드, 맞춤 지도와 최적화된 연체 물리 엔진으로 멀티플레이 운전을 즐기세요."
+      },
+      "dayz": {
+        "description": "DayZ 전용 서버에서 모드, 맞춤 임무와 고성능 하드웨어로 종말 이후 생존 게임을 즐기세요."
+      },
+      "empyrion": {
+        "description": "Empyrion Galactic Survival 서버에서 시나리오, 설계도 공유와 최적화된 우주 탐험 및 기지 건설을 지원합니다."
+      },
+      "groundbranch": {
+        "description": "Ground Branch 전용 서버에서 맞춤 임무와 무기 장비 구성을 지원합니다."
+      },
+      "insurgency": {
+        "description": "Insurgency Sandstorm 전용 서버에서 모드와 맞춤 게임 모드를 지원합니다."
+      },
+      "openttd": {
+        "description": "OpenTTD 전용 서버에서 NewGRF와 대형 지도를 지원합니다."
+      },
+      "scum": {
+        "description": "SCUM 전용 서버에서 신진대사 시뮬레이션과 차량 생성을 지원합니다."
+      },
+      "sonsoftheforest": {
+        "description": "Sons of the Forest 전용 서버에서 모드, 자동 저장과 고성능 하드웨어로 협동 생존 공포 게임을 즐기세요."
+      },
+      "stormworks": {
+        "description": "Stormworks Build and Rescue 서버에서 Workshop, 맞춤 임무와 멀티플레이 차량 시뮬레이션에 최적화된 물리 동기화를 지원합니다."
+      },
+      "projectzomboid": {
+        "description": "Project Zomboid 전용 서버에서 Steam Workshop 모드, 샌드박스 설정과 하드코어 좀비 생존에 최적화된 성능을 제공합니다."
+      },
+      "palworld": {
+        "description": "Palworld 전용 서버에서 대용량 RAM, 자동 저장과 최적화된 성능으로 팰을 수집하고 기지를 함께 건설하세요."
+      },
+      "vintagestory": {
+        "description": "Vintage Story 전용 서버에서 모드, 시간 안정성 시스템과 야생 생존에 최적화된 성능을 지원합니다."
+      },
+      "cs16": {
+        "description": "Counter-Strike 1.6 전용 서버에서 AMX Mod X, 맞춤 지도와 낮은 핑으로 클래식 경쟁 FPS를 즐기세요."
+      },
+      "ark": {
+        "description": "ARK 전용 서버에서 모드, 클러스터와 고성능 하드웨어로 공룡을 길들이고 부족 전쟁을 벌이세요."
+      },
+      "arkascended": {
+        "description": "ARK: Survival Ascended 전용 서버에서 모드, 클러스터와 고성능 하드웨어로 공룡을 길들이고 부족 전쟁을 벌이세요."
+      },
+      "tf2": {
+        "description": "TF2 전용 서버에서 SourceMod 플러그인, 맞춤 지도와 낮은 핑으로 경쟁 및 일반 게임을 즐기세요."
+      },
+      "valheim": {
+        "description": "Valheim 전용 서버에서 BepInEx 모드, 자동 백업과 낮은 지연 시간으로 바이킹 생존 모험을 즐기세요."
+      },
+      "barotrauma": {
+        "description": "Barotrauma 전용 서버에서 모드와 맞춤 잠수함을 지원하며 협동 잠수함 생존 공포 게임에 최적화되어 있습니다."
+      },
+      "gmod": {
+        "description": "GMod 전용 서버에서 Workshop 애드온과 DarkRP, TTT 같은 맞춤 게임 모드를 지원합니다."
+      },
+      "cs2": {
+        "description": "Counter-Strike 2 전용 서버에서 Source 2 엔진 최적화, 맞춤 Workshop 지도와 높은 틱 속도로 경쟁 게임을 즐기세요."
+      },
+      "luanti": {
+        "description": "Luanti 전용 서버에서 모드와 맞춤 게임, 오픈 소스 복셀 샌드박스에 적합한 안정적인 성능을 제공합니다."
+      },
+      "spaceengineers": {
+        "description": "Space Engineers 전용 서버에서 모드, 물리 최적화와 고성능 하드웨어로 우주선을 건설하고 탐험하세요."
+      },
+      "terraria": {
+        "description": "Terraria 전용 서버에서 tModLoader와 자동 백업을 지원하며 멀티플레이 샌드박스에 최적화되어 있습니다."
+      },
+      "satisfactory": {
+        "description": "Satisfactory 전용 서버에서 저장 관리, 모드와 고성능 하드웨어로 공장을 함께 건설하세요."
+      },
+      "necesse": {
+        "description": "Necesse 전용 서버에서 모드, 정착지 관리와 멀티플레이 생존 및 제작에 최적화된 성능을 제공합니다."
+      },
+      "stardewvalley": {
+        "description": "Stardew Valley 전용 서버에서 SMAPI 모드, 협동 농장 저장과 안정적인 멀티플레이를 지원합니다."
+      },
+      "scp5k": {
+        "description": "SCP: 5K 전용 서버에서 맞춤 시나리오, 전술 장비와 팀 기반 공포 FPS 작전에 최적화된 성능을 제공합니다."
+      },
+      "vrising": {
+        "description": "V Rising 전용 서버에서 성을 꾸미고 PvP/PvE 모드로 뱀파이어 제국을 건설하세요."
+      },
+      "conanexiles": {
+        "description": "Conan Exiles 전용 서버에서 Steam Workshop 모드, 관리자 기능과 극한 생존에 최적화된 성능을 제공합니다."
+      },
+      "factorio": {
+        "description": "Factorio 멀티플레이 서버에서 모드, 자동 저장과 고성능 하드웨어로 대규모 공장 자동화 프로젝트를 진행하세요."
+      },
+      "astroneer": {
+        "description": "Astroneer 전용 서버에서 지형 변형 동기화, 크로스플레이와 협동 우주 탐험에 최적화된 성능을 제공합니다."
+      },
+      "starbound": {
+        "description": "Starbound 전용 서버에서 모드와 자동 우주 백업을 지원하며 성간 샌드박스 모험에 최적화되어 있습니다."
+      },
+      "squad": {
+        "description": "Squad 전용 서버에서 100명 플레이, RCON 액세스와 전술 군사 전투용 맞춤 레이어를 지원합니다."
+      },
+      "ats": {
+        "description": "American Truck Simulator 호송 서버에서 TruckersMP와 ProMods를 지원하며 안정적인 멀티플레이 운전을 제공합니다."
+      }
     }
   },
   "dedicated": {
@@ -294,7 +529,35 @@
       "subtitle": "몇 분 안에 고성능 전용 서버를 배포하세요. 선택에 도움이 필요하신가요? 전문가가 도와드립니다.",
       "deploy_now": "지금 배포",
       "talk_to_sales": "영업팀과 상담"
-    }
+    },
+    "features": {
+      "ddos": {
+        "title": "DDoS 보호",
+        "description": "30 Tbps 이상의 대규모 트래픽 필터링 용량과 사용자 지정 XDP/eBPF 필터 지원"
+      },
+      "install": {
+        "title": "15분 내 설치",
+        "description": "자동 배포 시스템을 통한 자동 프로비저닝"
+      },
+      "console": {
+        "title": "전체 루트 권한",
+        "description": "서버 설정과 소프트웨어를 자유롭게 관리"
+      },
+      "config": {
+        "title": "맞춤 구성",
+        "description": "요구 사항에 맞게 하드웨어 사양 변경"
+      },
+      "support": {
+        "title": "연중무휴 지원",
+        "description": "연중무휴 우선 기술 지원"
+      },
+      "network": {
+        "title": "프리미엄 네트워크",
+        "description": "여러 Tier 1 사업자와의 연결 및 글로벌 피어링"
+      }
+    },
+    "features_description": "모든 서버에 이 기능이 추가 비용 없이 포함됩니다",
+    "cta_description": "전용 서버는 저희의 최상위 상품입니다. 더 가볍고 경제적인 옵션은 VPS 요금제를 확인하거나 저희 팀에 문의하세요."
   },
   "vps": {
     "metadata": {
@@ -305,6 +568,31 @@
         "가상 사설 서버",
         "KVM VPS"
       ]
+    },
+    "faqs": [
+      {
+        "question": "Performance VPS 요금제는 어떤 하드웨어를 사용하나요?",
+        "answer": "AMD Ryzen 9 9950X3D 프로세서와 DDR5 메모리, NVMe 스토리지의 조합이 저희 Performance VPS 노드의 표준 구성입니다. 높은 코어별 성능과 낮은 지연 시간으로 까다로운 작업을 처리할 수 있습니다."
+      },
+      {
+        "question": "Value VPS 요금제는 어떤 하드웨어를 사용하나요?",
+        "answer": "AMD EPYC 또는 Intel Xeon Gold 프로세서 2개에 DDR4 메모리와 SSD 스토리지를 조합하는 것이 저희 Value VPS 노드의 일반적인 구성입니다. 2017년부터 2026년까지 출시된 기업용 프로세서를 사용하며 모델은 재고에 따라 달라집니다."
+      },
+      {
+        "question": "Performance VPS와 Value VPS의 차이는 무엇인가요?",
+        "answer": "빠른 단일 코어 성능과 낮은 지연 시간이 필요한 애플리케이션에는 Performance VPS를 선택하세요. Value VPS는 같은 예산으로 더 많은 vCPU와 메모리를 제공해 일반적인 작업에 적합합니다."
+      },
+      {
+        "question": "각 VPS 시리즈에는 어떤 메모리와 스토리지가 사용되나요?",
+        "answer": "Performance VPS 노드의 표준 사양은 DDR5 메모리와 NVMe 스토리지입니다. Value VPS 노드는 DDR4 메모리와 SSD 스토리지를 기본으로 사용합니다."
+      }
+    ],
+    "hero_description": "최신 하드웨어, 초고속 스토리지, 연중무휴 전문가 지원을 갖춘 기업용 가상 사설 서버입니다.",
+    "cta_description": "Performance 시리즈는 고부하 작업에 최적화되어 있습니다. 예산이 한정되어 있다면 저희 팀에 문의하거나 위 설정에서 Value 시리즈로 전환하세요.",
+    "support_failover": "연중무휴 지원 | 장애 조치 옵션",
+    "series": {
+      "value": "합리적인 가격의 기업용 프로세서",
+      "performance": "뛰어난 코어별 성능을 갖춘 최신 세대 프로세서"
     }
   },
   "storage": {
@@ -383,7 +671,9 @@
   },
   "locations": {
     "title": "우리의 위치",
-    "description": "ForestRacks는 전 세계적으로 운영됩니다..."
+    "description": "ForestRacks는 전 세계적으로 운영됩니다...",
+    "availability_zone_notice": "각 위치는 가용 영역입니다. 서버는 {primary} 또는 {secondary} 같은 도시에 배치되며 가용 용량과 지연 시간 측정 결과에 따라 다른 데이터 센터로 이동할 수 있습니다.",
+    "network_monitoring": "네트워크 모니터링"
   },
   "leftbar": {
     "getting_started": "시작하기",

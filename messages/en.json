@@ -121,7 +121,30 @@
     "enterprise_hosting": "Enterprise Hosting",
     "contact_sales": "Contact Sales",
     "hero_description": "Enterprise datacenter and managed services tailored to compliance needs. Operated by experienced engineers, with customer satisfaction at the core of everything we do.",
-    "start_journey": "Get Started Today"
+    "start_journey": "Get Started Today",
+    "features": {
+      "compliance": {
+        "title": "Compliance & Custom Solutions",
+        "description": "Managed services, custom infrastructure and technical consulting to meet your security, compliance, and business requirements."
+      },
+      "optimization": {
+        "title": "Performance & Availability",
+        "description": "Modern, high-performance hardware with continuous performance, availability, and uptime monitoring."
+      },
+      "hardware": {
+        "title": "Infrastructure Stability",
+        "description": "High availability failover options and daily backups for scaling across several datacenters and resilience during interruptions."
+      },
+      "install": {
+        "title": "Deployment Control",
+        "description": "Manage provisioning, resources, and operations with direct control over your infrastructure and deployments."
+      },
+      "network": {
+        "title": "Peering & Connectivity",
+        "description": "Peering at major internet exchanges reduces latency between your applications and external network providers."
+      }
+    },
+    "features_description": "From individual applications to dedicated environments, we support your operations with monitored infrastructure, direct connectivity, and deployment control."
   },
   "docs": {
     "on_this_page": "On this page",
@@ -193,13 +216,13 @@
         "player_slots_q": "Do you limit player slots?",
         "player_slots_a": "Player count depends on your plan. While you can change the limit to anything supported by the game, our base plans support fewer players while premium plans can handle more players.",
         "uptime_q": "Are the servers online 24/7?",
-        "uptime_a": "Yes, all servers run in reliable datacenters with our uptime guarantee, regardless of your plan.",
+        "uptime_a": "Game servers are designed to run 24/7. During an outage, we typically automatically failover your server on another data center, regardless of your plan.",
         "custom_start_q": "Can I use my own start file?",
         "custom_start_a": "Yes, you can upload and run custom executables via our control panel for full server customization.",
         "backups_q": "Are backups included?",
         "backups_a": "Yes, servers include multiple backup slots and configure backup scheduling in the panel to save a copy of your server daily.",
         "hardware_q": "What hardware do you use?",
-        "hardware_a": "Every game server runs on an AMD Ryzen 9 9950X3D processor: 16 cores, up to 5.7 GHz boost, and 128 MB of L3 cache with 3D V-Cache. Each node pairs it with DDR5 memory, NVMe storage, and 10Gbps+ fiber connectivity. CPU resources are allocated per plan, and each plan lists its included CPU threads.",
+        "hardware_a": "AMD Ryzen 9 9950X3D processor (16 cores, up to 5.7 GHz boost, and 128 MB of L3 cache with 3D V-Cache) paired with DDR5 memory, NVMe storage, and 10Gbps+ fiber connectivity is our standard game server node configuration. CPU resources are allocated per plan, and each plan lists its included CPU threads.",
         "plan_change_q": "Can I change my plan later?",
         "plan_change_a": "Yes, you can upgrade or downgrade your server plan anytime from the billing panel with just a couple clicks.",
         "unmetered_q": "How are unmetered or unspecified resources handled?",
@@ -252,7 +275,479 @@
       "monthly": "Monthly",
       "quarterly": "Quarterly",
       "annually": "Annually"
-    }
+    },
+    "configuration": {
+      "game_location": "Choose the best location for you and your players!",
+      "server_software": "Select your preferred server software",
+      "discord_location": "Choose the best location for optimal Discord API latency!",
+      "bot_language": "Select your bot's programming language",
+      "database_location": "Choose the best location for your database!",
+      "server_release": "Select your preferred server release type",
+      "select_option": "Select an option"
+    },
+    "catalog": {
+      "minecraft": {
+        "description": "Premium Minecraft Java server hosting with automatic setup, mod support for Bukkit, Spigot, Paper, and Forge, plus DDoS protection and automatic backups.",
+        "long_description": "Minecraft Java Edition is the original version of the best-selling sandbox game, with over 300 million players. Build, explore procedurally generated worlds, mine resources, craft tools, and survive against creatures of the night.\n\nOur Minecraft server hosting runs vanilla and modded servers on high-performance hardware. We support Spigot, Paper, Bukkit, Forge, Fabric, and more with one-click installation. Each plan includes automatic backups, DDoS protection, automatic setup, full FTP access, and a control panel for server management."
+      },
+      "wordpress": {
+        "description": "Popular CMS for websites and blogs",
+        "long_description": "WordPress is the most popular content management system, powering over 40% of all websites. Our WordPress hosting handles updates, SSL, and daily backups, so you can focus on content."
+      },
+      "discord-bot": {
+        "description": "Host your Discord bots with multiple language support",
+        "long_description": "Deploy and host your Discord bots in JavaScript, Python, Java, and other\n    languages. Our Discord bot hosting includes automatic restarts and monitoring."
+      },
+      "mariadb": {
+        "description": "Enhanced MySQL-compatible relational database",
+        "long_description": "MariaDB is a drop-in replacement for MySQL. Our MariaDB hosting includes daily backups, monitoring, and simple plan upgrades."
+      },
+      "postgres": {
+        "description": "Advanced open-source relational database",
+        "long_description": "PostgreSQL is an open-source object-relational database. Our PostgreSQL hosting supports JSON, indexing, and a wide range of data types."
+      },
+      "redis": {
+        "description": "In-memory database for caching, key value, and real-time apps",
+        "long_description": "Redis is an open-source, in-memory data store used as a database, cache, and message broker. Our Redis hosting is built for high-throughput, low-latency workloads."
+      },
+      "rust": {
+        "description": "Premium Rust dedicated server hosting with Oxide and Carbon mod support, automatic wipe scheduling, RCON access, and DDoS protection for survival communities.",
+        "long_description": "Rust is a multiplayer survival game where players gather resources, build bases, and fight to survive against both the environment and other players. Starting with nothing but a rock, you craft weapons, build shelters, form alliances, and raid enemies in an open world. Rust ships regular content updates.\n\nOur Rust server hosting runs on high-performance hardware with full Oxide and Carbon mod support, automatic wipe scheduling, and RCON access. Each plan includes DDoS protection, automatic setup, daily automatic backups, and a control panel. Run a vanilla survival server, a modded PvP arena, a build server, or a roleplay community."
+      },
+      "hytale": {
+        "description": "Hytale dedicated server hosting with mod support and custom content tools for block-based adventure and creativity.",
+        "long_description": "Hytale is a block-based adventure game from Hypixel Studios, combining the creative freedom of sandbox games with RPG and adventure gameplay. Explore procedurally generated worlds filled with dungeons, creatures, and secrets, or build with its creation tools. Hytale includes modding support.\n\nOur Hytale servers run on high-performance hardware for the game's multiplayer. Each plan includes mod support, custom content compatibility, admin tools, and DDoS protection. Run adventure servers, building communities, or custom game modes."
+      },
+      "unturned": {
+        "description": "Unturned dedicated server hosting with Workshop mod support, custom maps, and reliable performance for free-to-play zombie survival adventures.",
+        "long_description": "Unturned is a free-to-play zombie survival sandbox game with blocky graphics. Scavenge for supplies, craft items, build bases, drive vehicles, and survive against zombies and other players across official and community-created maps. Unturned supports the Steam Workshop.\n\nOur Unturned server hosting provides dedicated servers with full Steam Workshop integration for mods, custom maps, and plugins. Each plan includes Rocket mod support, automatic updates, and DDoS protection. Run a PvP arena, a roleplay community, a sandbox, or a classic survival server."
+      },
+      "scpsl": {
+        "description": "SCP: Secret Laboratory server hosting with EXILED plugin support, custom configs, and optimized performance for multiplayer horror containment breaches.",
+        "long_description": "SCP: Secret Laboratory is a free-to-play multiplayer horror game set in the SCP Foundation universe. Play as escaping scientists, armed facility guards, chaos insurgents, or SCP creatures in rounds of asymmetric gameplay. It combines horror, strategy, and social deduction based on the SCP mythos.\n\nOur SCP: Secret Laboratory server hosting provides dedicated servers with full EXILED plugin framework support. Features include custom config presets, remote admin access, automatic updates, and DDoS protection. Run a vanilla server, a modded setup with custom SCPs, or a roleplay community."
+      },
+      "minecraftbedrock": {
+        "description": "Minecraft Bedrock server hosting for cross-platform play on Xbox, PlayStation, Nintendo Switch, mobile, and Windows with addon support and automatic setup.",
+        "long_description": "Minecraft Bedrock Edition is the cross-platform version of Minecraft that connects players across Xbox, PlayStation, Nintendo Switch, iOS, Android, and Windows 10/11. Build, explore, and survive together regardless of what device your friends are playing on, with crossplay across the Minecraft community.\n\nOur Minecraft Bedrock dedicated server hosting provides cross-platform multiplayer with support for behavior packs, resource packs, and custom addons. Features include automatic backups, DDoS protection, automatic deployment, and a control panel for server management. Suitable for family servers, educational worlds, or large community realms where players on any device can join."
+      },
+      "pavlov": {
+        "description": "Pavlov VR dedicated server hosting with custom map support, Game Modes, and low-latency performance for virtual reality combat.",
+        "long_description": "Pavlov VR is a virtual reality multiplayer shooter, often called the 'VR Counter-Strike' for its tight gunplay. It features realistic weapon handling, team-based combat, and community-driven content including custom maps, game modes, and modifications. Game modes range from Search and Destroy to TTT rounds and zombie survival.\n\nOur Pavlov VR server hosting runs on high-performance hardware tuned for the low-latency requirements of virtual reality. Features include Workshop custom map support, configurable Game Modes, RCON access, automatic updates, and DDoS protection. Host competitive matches, community game nights, or custom game modes."
+      },
+      "custom-website": {
+        "description": "Tailored website hosting for unique projects",
+        "long_description": "Custom Website hosting provides a flexible platform for any web project, regardless of the technologies you use. Build with HTML/CSS, JavaScript frameworks, PHP, or other web technologies. The platform supports custom configuration."
+      },
+      "eco": {
+        "description": "Eco dedicated server hosting with mod support, economy systems, and optimized performance for collaborative civilization building with real ecological consequences.",
+        "long_description": "Eco is a multiplayer survival game where players collaborate to build a civilization while balancing economic development against ecological impact. Harvest resources, craft goods, establish laws through democratic government systems, and develop technology, but every action affects the ecosystem. Build too recklessly, and you'll destroy the very world you're trying to save from an approaching meteor.\n\nOur Eco server hosting runs on high-performance hardware for the economy and ecology simulations in Eco. Features include full mod support, persistent world saves, server configuration tools, and DDoS protection. Run a survival community, an economic-systems experiment, or an environmental teaching server."
+      },
+      "arma3": {
+        "description": "Arma 3 dedicated server hosting with extensive mod support, mission file hosting, and high-performance hardware for realistic military simulation.",
+        "long_description": "Arma 3 is a military simulation platform for combined arms warfare. Command infantry, armor, aircraft, and naval vessels across open-world battlefields with realistic ballistics, vehicle simulation, and AI. The Zeus game master system and thousands of community mods support everything from casual co-op missions to milsim operations.\n\nOur Arma 3 server hosting runs on high-performance hardware with mod support through Steam Workshop and manual mod installation. Features include mission file management, headless client support for AI offloading, RCON access, automatic restarts, and DDoS protection. Run Zeus operations, Antistasi insurgency campaigns, King of the Hill servers, or milsim unit training."
+      },
+      "7daystodie": {
+        "description": "7 Days to Die dedicated server hosting with mod support, blood moon optimization, and high-performance hardware for zombie survival base building.",
+        "long_description": "7 Days to Die combines survival horror, tower defense, and RPG elements in a post-apocalyptic open world overrun by the undead. Scavenge for supplies, craft weapons, build fortifications, and level up your character as you prepare for the dreaded blood moon horde nights when waves of zombies assault your base. With full voxel destruction, deep crafting systems, and intense combat, every week brings new challenges.\n\nOur 7 Days to Die servers handle blood moon events and large bases. Features include support for overhaul mods like Darkness Falls and Undead Legacy, automatic backups, admin tools, and DDoS protection. Survive with a small group of friends or run a large community server."
+      },
+      "beamng": {
+        "description": "BeamMP dedicated server hosting with vehicle mod support, custom maps, and optimized performance for realistic soft-body physics multiplayer driving.",
+        "long_description": "BeamNG.drive uses soft-body simulation for its vehicle physics, modeling crash dynamics, suspension behavior, and vehicle deformation. Drive, crash, and customize hundreds of vehicles across diverse maps in this sandbox driving game. BeamMP multiplayer support lets you share the chaos with friends in real-time.\n\nOur BeamMP server hosting runs on high-performance hardware with physics synchronization across all connected players. Features include vehicle mod support, custom map compatibility, player management tools, and DDoS protection. Host casual cruising sessions, organized racing events, crash derby competitions, or roleplay servers."
+      },
+      "dayz": {
+        "description": "DayZ dedicated server hosting with mod support, custom missions, and high-performance hardware for authentic post-apocalyptic survival.",
+        "long_description": "DayZ is a post-apocalyptic survival game set in the open world of Chernarus, overrun by infected and desperate survivors. Scavenge for food, water, weapons, and medical supplies while navigating tense encounters with other players where trust is rare and betrayal is common. Realistic survival mechanics, dynamic weather, and emergent storytelling shape each life in DayZ.\n\nOur DayZ servers include full mod support through Steam Workshop and custom mission files. Features include trader system compatibility, custom spawn loadouts, automatic restarts, BattlEye anti-cheat integration, and DDoS protection. Run a vanilla survival server, a modded PvP experience, or a roleplay community."
+      },
+      "empyrion": {
+        "description": "Empyrion Galactic Survival server hosting with scenario support, blueprint sharing, and optimized performance for space exploration and base building.",
+        "long_description": "Empyrion - Galactic Survival is a 3D open-world space sandbox combining survival, construction, and exploration across an entire galaxy. Build bases and spacecraft block by block, mine resources on planets, engage in ground and space combat, and trade with factions. Procedurally generated galaxies give each game a different map.\n\nOur Empyrion servers include full scenario support for custom game modes like Reforged Eden. Features include blueprint sharing configuration, admin tools, automatic backups, and DDoS protection. Run co-op galaxies, PvP faction wars, or custom scenario communities."
+      },
+      "groundbranch": {
+        "description": "Ground Branch dedicated server hosting with custom mission support and weapon loadouts.",
+        "long_description": "Ground Branch is a tactical shooter developed in consultation with special operations veterans, focused on CQB and small-unit tactics. Plan your approach, gear up with realistic weapon customization, and execute operations in single-player or cooperative multiplayer. Gameplay favors methodical movement over run-and-gun action.\n\nOur Ground Branch server hosting runs on high-performance hardware. Features include custom mission support, server configuration, admin controls, and DDoS protection. Run team training operations, pickup games, or tactical events."
+      },
+      "insurgency": {
+        "description": "Insurgency Sandstorm dedicated server hosting with mod support and custom game modes.",
+        "long_description": "Insurgency: Sandstorm is a team-based tactical FPS with lethal gunplay and methodical pacing. Modern-warfare combat uses realistic weapon handling, a limited HUD, and high lethality that rewards positioning and team coordination. Game modes include competitive multiplayer and cooperative operations against AI.\n\nOur Insurgency: Sandstorm server hosting runs on high-performance hardware with full mod support through mod.io integration. Features include custom Game Modes, map rotation management, RCON access, and DDoS protection. Run competitive matches, casual PvP servers, cooperative checkpoint servers, or modded games."
+      },
+      "openttd": {
+        "description": "OpenTTD dedicated server hosting with NewGRF support and large map capabilities.",
+        "long_description": "OpenTTD is an open-source reimplementation of Transport Tycoon Deluxe, expanded with many improvements and features. Build railways, roads, airports, and harbors to create a transportation network spanning continents. Compete or cooperate with friends across large maps supporting thousands of vehicles and complex rail junctions.\n\nOur OpenTTD servers handle large maps with many companies and vehicles. Features include NewGRF mod support, game settings, automatic saves, and admin controls. Run cooperative empire-building sessions, competitive matches, or modded games with custom vehicle sets."
+      },
+      "scum": {
+        "description": "SCUM dedicated server hosting with metabolism simulation and vehicle spawning.",
+        "long_description": "SCUM is a survival game with detailed character customization and a metabolism system that tracks nutrition, hydration, body composition, and skill training. You play a prisoner in a televised reality show, gathering resources, crafting gear, building shelters, and fighting in PvP combat while managing your character's biological needs.\n\nOur SCUM server hosting runs on high-performance hardware tuned for the game's simulation systems. Features include admin tools for spawning vehicles and items, event zone configuration, automatic restarts, and DDoS protection. Run a hardcore PvP server, a PvE survival community, or a roleplay server with custom rules."
+      },
+      "sonsoftheforest": {
+        "description": "Sons of the Forest dedicated server hosting with mod support, automatic saves, and high-performance hardware for co-op survival horror.",
+        "long_description": "Sons of the Forest is the sequel to The Forest, dropping you onto a cannibal-infested island in search of a missing billionaire. Build shelters, craft weapons, gather food, and survive against mutant creatures in this open-world survival horror game. It includes AI companions, dynamic seasons, and a story to uncover.\n\nOur Sons of the Forest server hosting provides dedicated servers for co-op gameplay. Features include automatic save backups, DDoS protection, automatic setup, and full control panel access for server configuration. Explore caves with friends, build forest bases, or uncover the island's secrets together."
+      },
+      "stormworks": {
+        "description": "Stormworks Build and Rescue server hosting with Workshop support, custom missions, and optimized physics synchronization for multiplayer vehicle simulation.",
+        "long_description": "Stormworks: Build and Rescue is an engineering sandbox where you design, build, and pilot your own vehicles for search and rescue operations. Create boats, helicopters, planes, and ground vehicles using a component-based building system, then test them in dynamic weather conditions and rescue scenarios. Engineering mechanics include fuel systems, electrical circuits, and Lua programming.\n\nOur Stormworks server hosting provides dedicated servers with physics synchronization for multiplayer sessions. Features include Steam Workshop integration for sharing vehicles, custom mission support, admin controls, and DDoS protection. Run cooperative rescue operations, test vehicle designs with friends, or host creative building sessions."
+      },
+      "projectzomboid": {
+        "description": "Project Zomboid dedicated server hosting with Steam Workshop mod support, sandbox customization, and optimized performance for hardcore zombie survival.",
+        "long_description": "Project Zomboid is a zombie survival RPG with a realistic take on surviving the apocalypse. Scavenge for supplies, fortify safehouses, farm crops, fish, trap animals, and fight off hordes of the undead in an open world with deep simulation systems. It features isometric graphics, extensive crafting, character progression, and permanent death.\n\nOur Project Zomboid server hosting runs on high-performance hardware tuned for large maps and large zombie populations. Features include full Steam Workshop mod support, complete sandbox customization, automatic backups, admin tools, and DDoS protection. Run a hardcore survival server, a roleplay community, or a modded adventure with friends."
+      },
+      "palworld": {
+        "description": "Palworld dedicated server hosting with high RAM allocation, automatic saves, and optimized performance for creature collecting and base building multiplayer.",
+        "long_description": "Palworld is an open-world survival game where creature collecting meets crafting. Catch and befriend creatures called Pals, put them to work in your base, ride them into battle, or fight alongside them against bosses. Build bases, explore the map, and survive a world where Pals act as companions, workers, or weapons.\n\nOur Palworld servers come with the RAM and CPU for multiplayer gameplay. Features include automatic world saves, server configuration, DDoS protection, and a control panel for server management. Run a base with friends, hunt rare Pals together, or tackle boss raids."
+      },
+      "vintagestory": {
+        "description": "Vintage Story dedicated server hosting with mod support, temporal stability mechanics, and optimized performance for immersive wilderness survival.",
+        "long_description": "Vintage Story is a survival sandbox inspired by early human history, featuring crafting systems, agriculture, and a world filled with ancient dangers. Master primitive technologies, forge metals, cultivate crops through the seasons, and explore procedurally generated worlds while managing the temporal stability system. It has a large modding community.\n\nOur Vintage Story server hosting runs on high-performance hardware tuned for the game's simulation systems. Features include full mod support through the Vintage Story mod portal, world backup systems, admin commands, and DDoS protection. Run a medieval village with friends, a hardcore survival community, or heavily modded worlds."
+      },
+      "cs16": {
+        "description": "Counter-Strike 1.6 dedicated server hosting with AMX Mod X support, custom maps, and low-ping performance for classic competitive FPS gameplay.",
+        "long_description": "Counter-Strike 1.6 is the tactical shooter that defined competitive gaming and launched esports into the mainstream. It features precise gunplay, team coordination, and maps that have become cultural icons. Despite newer iterations, CS 1.6 keeps a dedicated community.\n\nOur Counter-Strike 1.6 server hosting runs on high-performance hardware with low-latency performance for competitive play. Features include AMX Mod X plugin support, custom map rotations, anti-cheat integration, RCON access, and DDoS protection. Run competitive matches, pub servers with custom mods, or surf and bhop servers."
+      },
+      "ark": {
+        "description": "ARK dedicated server hosting with mod support, cluster capabilities, and high-performance hardware for dinosaur taming and tribe warfare.",
+        "long_description": "ARK: Survival Evolved drops you on an island teeming with dinosaurs and other prehistoric creatures waiting to be tamed. Harvest resources, craft tools, build shelters, and establish tribes as you progress from survivor to commanding armies of tamed creatures. It includes breeding mechanics, boss fights, base building, and multiple expansion maps.\n\nOur ARK server hosting runs on high-performance hardware with the resources for large bases and many tamed creatures. Features include full Steam Workshop mod support, cluster configuration for multi-map setups, RCON access, automatic restarts, and DDoS protection. Run a PvP tribal warfare server, a PvE breeding community, or a heavily modded adventure."
+      },
+      "arkascended": {
+        "description": "ARK: Survival Ascended dedicated server hosting with mod support, cluster capabilities, and high-performance hardware for dinosaur taming and tribe warfare.",
+        "long_description": "ARK: Survival Ascended rebuilds ARK's dinosaur survival worlds in Unreal Engine 5. Form a tribe, tame and breed prehistoric creatures, gather resources, and build a base as you explore The Island and its expansion maps.\n\nOur ARK: Survival Ascended server hosting includes mod support, cluster configuration for multi-map setups, RCON access, automatic restarts, and DDoS protection. Configure a PvP tribe server or a PvE community with custom settings and mods."
+      },
+      "tf2": {
+        "description": "TF2 dedicated server hosting with SourceMod plugin support, custom maps, and low-ping performance for competitive and casual gameplay.",
+        "long_description": "Team Fortress 2 is Valve's free-to-play class-based multiplayer shooter with nine character classes, each with its own abilities and playstyle. From the rocket-jumping Soldier to the backstabbing Spy, TF2 pairs strategic depth with a cartoon art style. It still gets regular updates and seasonal events.\n\nOur TF2 server hosting runs on high-performance hardware with full SourceMod and MetaMod support for plugins and custom game modes. Features include custom map support, RCON access, automatic updates, and DDoS protection. Run competitive 6v6 matches, casual 12v12 servers, custom game modes like Prophunt or Deathrun, or trading communities."
+      },
+      "valheim": {
+        "description": "Valheim dedicated server hosting with BepInEx mod support, automatic backups, and low-latency performance for Viking survival adventures.",
+        "long_description": "Valheim is a Viking survival game set in a procedurally-generated purgatory. Explore mysterious lands, gather resources, craft weapons and armor, build mead halls, and battle mythical creatures as you prove yourself worthy to enter Valhalla. It uses a low-resolution art style and deep crafting systems.\n\nOur Valheim servers are set up for co-op exploration with friends. Features include full BepInEx and Valheim Plus mod support, automatic world backups, DDoS protection, and automatic deployment. The control panel handles server settings, player access, and world configurations. Build a Viking village, tackle bosses with your clan, or explore the tenth world together."
+      },
+      "barotrauma": {
+        "description": "Barotrauma dedicated server hosting with mod support, custom submarines, and optimized performance for co-op submarine survival horror adventures.",
+        "long_description": "Barotrauma is a 2D co-op submarine simulator set in the depths of Jupiter's moon Europa. Manage your crew, maintain critical systems, craft supplies, fight off alien creatures, and survive the ocean trenches. It has mechanics for submarine operation, crafting, medical treatment, and electrical engineering.\n\nOur Barotrauma server hosting runs on high-performance hardware with full mod and custom submarine support through Steam Workshop. Features include campaign save management, admin controls, automatic backups, and DDoS protection. Run campaign missions with friends, host PvP submarine battles, or explore modded content."
+      },
+      "gmod": {
+        "description": "GMod dedicated server hosting with Workshop addon support and custom game modes like DarkRP and TTT for creative communities.",
+        "long_description": "Garry's Mod is a physics sandbox built on Valve's Source engine, with freedom to spawn objects, build contraptions, and create anything. Beyond the sandbox, GMod hosts thousands of community game modes including DarkRP, Trouble in Terrorist Town (TTT), Prophunt, and Murder. It uses Steam Workshop integration for addons and content.\n\nOur GMod servers include full Steam Workshop and addon support. Each plan includes addon installation, FastDL configuration for client downloads, RCON access, DDoS protection, and a control panel. It handles high player counts and large addon configurations."
+      },
+      "cs2": {
+        "description": "Counter-Strike 2 dedicated server hosting with Source 2 engine optimization, custom workshop maps, and high-tick-rate performance for competitive gameplay.",
+        "long_description": "Counter-Strike 2 is the competitive shooter rebuilt on the Source 2 engine. It adds tick-rate independent gameplay, volumetric smokes, and redesigned maps, keeping the skill-based gameplay Counter-Strike is known for.\n\nOur Counter-Strike 2 server hosting runs on high-performance hardware for Source 2's requirements. Each plan includes custom Workshop map support, server configuration, RCON access, high tick-rate, and DDoS protection. Run competitive practice servers, casual matches, or custom game modes."
+      },
+      "luanti": {
+        "description": "Luanti dedicated server hosting with mod support, custom games, and reliable performance for free open-source voxel sandbox adventures.",
+        "long_description": "Luanti is a free, open-source voxel game engine that serves as a platform for community-created games. It runs survival adventures, creative building, educational tools, and competitive minigames, with modding support and a lightweight design. It is free to play with full freedom to create.\n\nOur Luanti server hosting runs on high-performance hardware with full mod and game support from the Luanti ContentDB. Features include mod installation, world management, admin privileges, and DDoS protection. Run a survival server with Luanti Game, host educational builds, or host custom game creations."
+      },
+      "spaceengineers": {
+        "description": "Space Engineers dedicated server hosting with mod support, physics optimization, and high-performance hardware for spacecraft building and exploration.",
+        "long_description": "Space Engineers is a sandbox for building and piloting spacecraft in a fully destructible, physics-based universe. Design and construct ships, stations, and planetary bases block by block, then mine asteroids, explore planets, and survive in the void of space. It includes volumetric physics, programmable blocks, and engineering systems.\n\nOur Space Engineers server hosting runs on high-performance hardware optimized for the game's physics simulation. Features include full Steam Workshop mod support, torch server management compatibility, automatic backups, admin tools, and DDoS protection. Build capital ships with friends, run faction-based PvP servers, or create automated facilities."
+      },
+      "terraria": {
+        "description": "Terraria dedicated server hosting with tModLoader support, automatic backups, and optimized performance for multiplayer sandbox adventures.",
+        "long_description": "Terraria is a 2D sandbox adventure that blends exploration, crafting, building, and combat. Dig underground for rare ores, battle bosses, build bases, and find thousands of items across procedurally generated worlds.\n\nOur Terraria servers are set up for multiplayer. Features include full tModLoader support for mods like Calamity and Thorium, automatic world backups, DDoS protection, and a control panel. Tackle Expert Mode with friends, build collaborative projects, or explore modded content together."
+      },
+      "satisfactory": {
+        "description": "Satisfactory dedicated server hosting with save management, mod support, and high-performance hardware for cooperative factory construction.",
+        "long_description": "Satisfactory is Coffee Stain Studios' first-person factory building game set on an alien planet. Design and construct production lines, automate resource gathering and manufacturing, explore the world, and work toward completing Project Assembly. It runs in full 3D with logistics systems and progression.\n\nOur Satisfactory server hosting runs on high-performance hardware that handles factory complexes with thousands of machines. Features include save file management, mod support, admin controls, automatic backups, and DDoS protection. Collaborate on a mega-factory with friends, optimize production ratios, or explore the planet together."
+      },
+      "necesse": {
+        "description": "Necesse dedicated server hosting with mod support, settlement management, and optimized performance for multiplayer survival crafting adventures.",
+        "long_description": "Necesse is a top-down survival crafting game where you explore procedurally generated worlds, build settlements, recruit colonists, and conquer dungeons with bosses. Gather resources, craft equipment, farm crops, raise animals, and expand your village while defending against monsters across dangerous biomes.\n\nOur Necesse server hosting runs on high-performance hardware with mod support. Features include world save management, admin controls, automatic backups, and DDoS protection. Build a farming settlement with friends, tackle bosses as a group, or run a heavily modded adventure server."
+      },
+      "stardewvalley": {
+        "description": "Stardew Valley dedicated server hosting with SMAPI mod support, co-op farm saves, and reliable performance for multiplayer farming adventures.",
+        "long_description": "Stardew Valley is the farming simulation where you move to the countryside to build a farm. Plant crops, raise animals, explore caves, fish in streams, and build relationships with the villagers in Pelican Town. It uses pixel art, and co-op multiplayer lets you share the farming life with friends.\n\nOur Stardew Valley servers are set up for co-op farming sessions. Features include SMAPI mod support, farm save management, easy connection setup, and DDoS protection. Run a vanilla farm through the seasons with friends, explore the Skull Cavern together, or host a modded farm."
+      },
+      "scp5k": {
+        "description": "SCP: 5K dedicated server hosting with custom scenarios, tactical loadouts, and optimized performance for team-based horror FPS operations.",
+        "long_description": "SCP: 5K is a tactical first-person shooter set within the SCP Foundation universe. Join MTF operatives as you conduct operations in containment facilities overrun by anomalous entities. It uses realistic weapon handling, team coordination, and SCP encounters where preparation and teamwork decide between containment and total breach.\n\nOur SCP: 5K server hosting runs on high-performance hardware for tactical multiplayer. Features include custom scenario configuration, server settings management, admin controls, and DDoS protection. Run tactical operations with your team, host community game nights, or create custom horror scenarios."
+      },
+      "vrising": {
+        "description": "V Rising dedicated server hosting with castle customization and PvP/PvE modes for vampire survival empire building.",
+        "long_description": "V Rising is Stunlock Studios' gothic vampire survival game where you awaken from centuries of slumber as a weakened vampire. Hunt for blood to regain strength, build a castle, convert servants, and rise to become the next Dracula. Fight mythical creatures, raid villages, forge gear, and compete with other vampires for dominion. It blends survival crafting, action combat, and base building.\n\nOur V Rising server hosting runs on high-performance hardware with configuration options for both PvP and PvE. Each plan includes castle limit settings, day/night cycle configuration, clan management, automatic saves, and DDoS protection. Build a vampire empire with friends, run a PvP server, or host a PvE cooperative server."
+      },
+      "conanexiles": {
+        "description": "Conan Exiles dedicated server hosting with Steam Workshop mod support, admin controls, and optimized performance for brutal survival gameplay.",
+        "long_description": "Conan Exiles is an open-world survival game set in the lands of Conan the Barbarian. Start as an exile, naked and starving, and rise to dominate through crafting, building, and combat. Construct fortress cities, capture and break the will of thralls, sacrifice enemies on altars to summon avatar gods, and explore a world filled with dungeons, monsters, and ruins.\n\nOur Conan Exiles server hosting runs on high-performance hardware with full Steam Workshop mod support. Each plan includes an admin control panel, automatic backups, DDoS protection, and RCON access. Run a PvP server, a PvE roleplaying community, or a modded Age of Calamitous adventure."
+      },
+      "factorio": {
+        "description": "Factorio multiplayer server hosting with mod support, automatic saves, and high-performance hardware for massive factory automation projects.",
+        "long_description": "Factorio is an award-winning factory building and automation game where you design and manage increasingly complex production lines. Harvest resources, research technologies, build infrastructure, automate production, and defend against hostile alien creatures. What starts as manual mining evolves into sprawling mega-factories with logistics networks, train systems, and circuit-controlled automation.\n\nOur Factorio servers are set up for multiplayer factory building. Features include full mod support for mods like Space Exploration and Krastorio, automatic save backups, RCON access, and a control panel. Run a megabase, speedrun with friends, or build modded factories."
+      },
+      "astroneer": {
+        "description": "Astroneer dedicated server hosting with terrain deformation sync, Cross-Platform, and optimized performance for cooperative space exploration.",
+        "long_description": "Astroneer is a space exploration sandbox where you reshape distant worlds using terrain deformation tools. Land on procedurally generated planets, harvest resources, build bases, craft vehicles, and uncover the mysteries of the solar system. It has a low-poly art style and cooperative play.\n\nOur Astroneer server hosting provides dedicated servers with terrain synchronization for multiplayer exploration. Each plan includes cross-platform play between PC and console, save management, admin controls, and DDoS protection. Explore planets together, build base networks, or complete galactic challenges as a team."
+      },
+      "starbound": {
+        "description": "Starbound dedicated server hosting with mod support, automatic universe backups, and optimized performance for interstellar sandbox adventures.",
+        "long_description": "Starbound is a 2D sandbox adventure across a procedurally generated universe. Crash-landed on an alien world, you explore planets, gather resources, craft weapons and armor, build bases, farm crops, and uncover the mysteries of the cosmos. It has pixel art and deep crafting systems.\n\nOur Starbound server hosting provides dedicated servers for multiplayer. Each plan includes full mod support through Steam Workshop, automatic universe backups, admin controls, and a control panel. Build a colony with friends, tackle story missions together, or explore the universe as a crew."
+      },
+      "squad": {
+        "description": "Squad dedicated server hosting with 100-player capacity, RCON access, and custom layers for tactical military combat.",
+        "long_description": "Squad is a tactical first-person shooter between arcade shooters and military simulation. Command squads of up to nine players in 100-player battles with combined arms warfare across infantry, vehicles, helicopters, and emplacements. Communication and teamwork are essential to capture objectives and defeat the enemy.\n\nOur Squad server hosting runs on high-performance hardware for 100-player battles. Each plan includes full RCON access, custom layer rotation, server licensing support, automatic restarts, and DDoS protection. Run a public server, competitive matches, or a private clan server."
+      },
+      "ats": {
+        "description": "American Truck Simulator convoy server hosting with TruckersMP support, ProMods compatibility, and reliable performance for multiplayer trucking.",
+        "long_description": "American Truck Simulator puts you behind the wheel of American big rigs as you haul cargo across a recreated United States. Drive through California, Nevada, Arizona, and beyond as you build a trucking company, customize your fleet, and explore thousands of miles of highways. It has realistic driving physics and regular map expansions.\n\nOur American Truck Simulator convoy server hosting provides dedicated servers for multiplayer trucking sessions. Each plan includes TruckersMP compatibility, ProMods support, automatic saves, and server configuration. Organize a weekend convoy, run a trucking company event, or cruise the open road with friends."
+      }
+    },
+    "feature_descriptions": {
+      "7daystodie_24_7_technical_support": "Expert 7 Days to Die server administrators available to help at all times",
+      "7daystodie_automatic_install": "Get your 7 Days to Die server online in minutes with our streamlined installation",
+      "7daystodie_mod_support": "Install popular overhaul mods like Darkness Falls with ease",
+      "7daystodie_optimization": "Server configurations optimized for blood moon events and maximum stability",
+      "admin_tools": "Admin tools for managing players and server settings",
+      "ark_24_7_technical_support": "Expert ARK server administrators available to help at all times",
+      "ark_automatic_install": "Get your ARK server online in minutes with our streamlined installation",
+      "arkascended_24_7_technical_support": "ARK server support available around the clock",
+      "arkascended_automatic_install": "Get your ARK: Survival Ascended server online with automatic installation",
+      "arkascended_ddos_protection": "DDoS protection included with every server",
+      "arkascended_mod_support": "Add custom maps, creatures, and game modes with Ascended's mod support",
+      "arkascended_optimization": "Server settings tuned for ARK: Survival Ascended",
+      "arkascended_world_backup_system": "Protect your server with automated backups and restore points",
+      "arma3_24_7_technical_support": "Expert Arma 3 server administrators available to help at all times",
+      "arma3_automatic_install": "Get your Arma 3 server online in minutes with our streamlined installation",
+      "arma3_mission_support": "Upload and run custom missions and scenarios with ease",
+      "astroneer_24_7_technical_support": "Expert Astroneer server administrators available to help at all times",
+      "astroneer_automatic_install": "Get your Astroneer server online in minutes with our streamlined installation",
+      "astroneer_optimization": "Server settings tuned for co-op exploration.",
+      "astroneer_save_backup_system": "Protect your planets with frequent automated backups and easy restoration",
+      "astroneer_save_file_upload": "Upload existing saves to continue exploring with your friends",
+      "ats_24_7_technical_support": "Expert ATS server administrators available to help at all times",
+      "ats_admin_tools": "Admin tools for managing your convoy.",
+      "ats_automatic_install": "Get your ATS convoy server online in minutes with our streamlined installation",
+      "ats_mod_support": "Sync mods with your convoy for custom trucks and maps",
+      "ats_optimization": "Server settings tuned for convoy driving.",
+      "ats_real_time_console": "Full console access to monitor and manage your convoy from anywhere",
+      "ats_save_backup_system": "Protect your convoy progress with frequent automated backups",
+      "barotrauma_24_7_technical_support": "Expert Barotrauma server administrators available to help at all times",
+      "barotrauma_automatic_install": "Get your Barotrauma server online in minutes with our streamlined installation",
+      "barotrauma_campaign_save_support": "Protect your campaign progress with automated backups",
+      "barotrauma_mod_support": "Install Steam Workshop mods for custom submarines and content",
+      "barotrauma_optimization": "Server settings tuned for Barotrauma's submarine simulation.",
+      "beamng_24_7_technical_support": "Expert BeamNG server administrators available to help at all times",
+      "beamng_automatic_install": "Get your BeamMP server online in minutes with our streamlined installation",
+      "beamng_custom_map_support": "Upload and use custom maps for unique driving experiences",
+      "beamng_mod_support": "Install vehicle mods and customizations for your server",
+      "beamng_optimization": "Physics state synced across all connected clients.",
+      "cdn_integration": "Global content delivery network for faster page loading worldwide",
+      "conanexiles_24_7_technical_support": "Expert Conan Exiles server administrators available to help at all times",
+      "conanexiles_automatic_install": "Get your Conan Exiles server online in minutes with our streamlined installation",
+      "cs16_24_7_technical_support": "Expert CS 1.6 server administrators available to help at all times",
+      "cs16_automatic_install": "Get your CS 1.6 server online in minutes with our streamlined installation",
+      "cs16_optimization": "Server configurations optimized for competitive gameplay and low ping",
+      "cs16_plugin_support": "Install AMX Mod X and other plugins to enhance your server",
+      "cs2_24_7_technical_support": "Expert CS2 server administrators available to help at all times",
+      "cs2_automatic_install": "Get your CS2 server online in minutes with our streamlined installation",
+      "cs2_competitive_config": "Pre-configured competitive settings for tournament play",
+      "cs2_custom_map_support": "Upload and host custom maps from the Workshop",
+      "cs2_optimization": "128-tick servers optimized for competitive gameplay",
+      "custom_map_support": "Upload and use custom maps to create unique player experiences",
+      "custom_website_24_7_support": "Our web hosting experts are available to help whenever you need assistance",
+      "custom_website_free_website_migration": "We'll transfer your existing website to our platform at no cost",
+      "custom_website_ftp_access": "Full FTP access to upload and manage your website files directly",
+      "custom_website_php_node_js_python": "Support for multiple languages like PHP, Node.js, Python, Ruby, and more",
+      "daily_backups": "Automated daily backups of your site. Keep your own copy of important data too",
+      "database_backups": "Scheduled backup system with ability to take multiple snapshots daily",
+      "database_infrastructure": "We maintain the hardware and host system. You manage your database and its data",
+      "dayz_24_7_technical_support": "Expert DayZ server administrators available to help at all times",
+      "dayz_automatic_install": "Get your DayZ server online in minutes with our streamlined installation",
+      "ddos_protection": "DDoS filtering helps reduce the impact of attacks",
+      "discord_bot_24_7_technical_support": "Discord bot specialists available around the clock to assist with any issues",
+      "discord_bot_auto_restart_on_crash": "Automatic bot restart helps keep your bot online for your Discord community",
+      "discord_bot_console_access": "View real-time bot logs and output directly from your web browser",
+      "discord_bot_database_integration": "Easy integration with MongoDB, PostgreSQL, Redis, and other databases",
+      "discord_bot_environment_variables": "Securely store bot tokens and configuration using environment variables",
+      "discord_bot_file_manager": "Browse, upload, and manage your bot files through our web interface",
+      "discord_bot_global_server_locations": "Choose from multiple locations to minimize Discord API latency",
+      "discord_bot_multi_language_support": "Support for JavaScript, Python, Java, C#, Go, Rust, and more programming languages",
+      "discord_bot_real_time_monitoring": "Monitor bot performance, memory usage, and uptime with detailed analytics",
+      "eco_24_7_technical_support": "Expert Eco server administrators available to help at all times",
+      "eco_automatic_install": "Get your Eco server online in minutes with our streamlined installation",
+      "eco_mod_support": "Install and manage mods to customize your Eco experience",
+      "email_hosting": "Professional email accounts with your domain name included",
+      "empyrion_24_7_technical_support": "Expert Empyrion server administrators available to help at all times",
+      "empyrion_automatic_install": "Get your Empyrion server online in minutes with our streamlined installation",
+      "empyrion_scenario_support": "Run custom scenarios and game modes for unique experiences",
+      "factorio_24_7_technical_support": "Expert Factorio server administrators available to help at all times",
+      "factorio_automatic_install": "Get your Factorio server online in minutes with our streamlined installation",
+      "factorio_mod_support": "Install mods from the Factorio mod portal with ease",
+      "factorio_optimization": "Server configurations optimized for megabases and UPS stability",
+      "file_manager": "Browse, upload, and configure anything with just a few clicks.",
+      "free_ssl_certificate": "Every website includes free SSL for enhanced security and SEO benefits",
+      "game_optimization": "Server settings tuned per game to hold a stable tick rate under load.",
+      "gmod_24_7_technical_support": "Expert GMod server administrators available to help at all times",
+      "gmod_admin_tools": "ULX and other admin mods for server management.",
+      "gmod_automatic_install": "Get your GMod server online in minutes with our streamlined installation",
+      "gmod_multiple_game_modes": "Host DarkRP, TTT, Sandbox, and other popular game modes",
+      "gmod_optimization": "Server configurations optimized for your chosen game mode",
+      "gmod_workshop_collection_support": "Automatically sync Steam Workshop addons with your server",
+      "groundbranch_24_7_technical_support": "Expert Ground Branch server administrators available to help at all times",
+      "groundbranch_automatic_install": "Get your Ground Branch server online in minutes with our streamlined installation",
+      "groundbranch_mission_support": "Create and run custom missions for your tactical operations",
+      "groundbranch_optimization": "Server configurations optimized for low-latency tactical gameplay",
+      "host_monitoring": "We monitor the host infrastructure around the clock",
+      "hytale_24_7_technical_support": "Expert Hytale server administrators available to help at all times",
+      "hytale_automatic_install": "Get your Hytale server online in minutes with our streamlined installation",
+      "insurgency_24_7_technical_support": "Expert Insurgency server administrators available to help at all times",
+      "insurgency_automatic_install": "Get your Insurgency server online in minutes with our streamlined installation",
+      "insurgency_custom_map_support": "Upload and run custom maps for unique combat scenarios",
+      "insurgency_mod_support": "Install mods to customize gameplay and add new content",
+      "insurgency_optimization": "Server configurations optimized for competitive tactical gameplay",
+      "luanti_24_7_technical_support": "Expert Luanti server administrators available to help at all times",
+      "luanti_automatic_install": "Get your Luanti server online in minutes with our streamlined installation",
+      "luanti_mod_support": "Install mods from ContentDB to enhance your server",
+      "map_rotation": "Upload and rotate custom maps for unique gameplay experiences",
+      "mariadb_migration_assistance": "Professional help migrating from MySQL or other databases",
+      "mariadb_technical_support": "Database experts available to assist with any MariaDB issues",
+      "minecraft_24_7_technical_support": "Our worldwide team of experts is available around the clock to help with any issues.",
+      "minecraft_automatic_install": "Get your server up and running in minutes with our simple checkout process.",
+      "minecraft_backup_system": "Protect your builds with automated server backups and easy restoration options.",
+      "minecraft_custom_configurations": "Configure every aspect of your server through our user-friendly control panel.",
+      "minecraft_ddos_protection": "DDoS filtering is included to help reduce the impact of attacks.",
+      "minecraft_global_server_locations": "Choose from multiple global locations to minimize latency for your players",
+      "minecraft_modern_hardware": "NVMe storage and DDR5 RAM.",
+      "minecraft_real_time_console": "Monitor and manage your server with full console access from anywhere.",
+      "minecraftbedrock_24_7_technical_support": "Our expert team is available around the clock to help with any issues",
+      "minecraftbedrock_addon_support": "Install and manage behavior packs and resource packs with ease",
+      "minecraftbedrock_automatic_install": "Get your Bedrock server up and running in minutes with our simple installation",
+      "minecraftbedrock_cross_platform": "Connect players from mobile, console, and Windows devices together",
+      "minecraftbedrock_custom_configurations": "Configure every aspect of your server through our user-friendly interface",
+      "minecraftbedrock_player_management": "Easily manage player permissions, bans, and whitelists through our panel",
+      "minecraftbedrock_real_time_console": "Monitor and manage your server with full console access from anywhere",
+      "minecraftbedrock_world_backup_system": "Protect your builds with automated world backups and easy restoration",
+      "mod_support": "Full Steam Workshop integration for easy mod management",
+      "necesse_24_7_technical_support": "Expert Necesse server administrators available to help at all times",
+      "necesse_automatic_install": "Get your Necesse server online in minutes with our streamlined installation",
+      "openttd_24_7_technical_support": "Expert OpenTTD server administrators available to help at all times",
+      "openttd_automatic_install": "Get your OpenTTD server online in minutes with our streamlined installation",
+      "openttd_newgrf_support": "Install NewGRFs to add new vehicles, industries, and more",
+      "openttd_optimization": "Server configurations optimized for large maps and many vehicles",
+      "openttd_save_game_support": "Upload and continue your transport empire from saved games",
+      "optimization": "Tune queries and indexes to fit your workload.",
+      "palworld_24_7_technical_support": "Expert Palworld server administrators available to help at all times",
+      "palworld_auto_restart_system": "Automatic server restarts to manage memory and maintain performance",
+      "palworld_automatic_install": "Get your Palworld server online in minutes with our streamlined installation",
+      "pavlov_24_7_technical_support": "VR gaming experts available to help with any server issues",
+      "pavlov_automatic_install": "Get your Pavlov VR server online in minutes with our streamlined installation",
+      "pavlov_custom_map_support": "Upload or use Workshop maps to create unique VR experiences",
+      "pavlov_game_modes": "Customize game modes and rules through our user-friendly control panel",
+      "pavlov_optimization": "Server settings tuned for low-latency VR gameplay.",
+      "plan_scaling": "Move to a larger plan when your database needs more resources",
+      "postgres_migration_assistance": "Professional help migrating from other databases to PostgreSQL",
+      "postgres_technical_support": "PostgreSQL experts available to assist with any database issues",
+      "projectzomboid_24_7_technical_support": "Expert Project Zomboid server administrators available to help at all times",
+      "projectzomboid_automatic_install": "Get your Project Zomboid server online in minutes with our streamlined installation",
+      "projectzomboid_optimization": "Server configurations optimized for large maps and many zombies",
+      "rcon_access": "Full RCON access to monitor and manage your server from anywhere",
+      "real_time_console": "Full console access to monitor and manage your server from anywhere",
+      "redis_24_7_monitoring": "Proactive monitoring of memory usage, connections, and performance",
+      "redis_daily_backups": "Backup schedule system with for taking multiple daily snapshots",
+      "redis_high_availability": "Works with Redis Sentinel when you set up failover across multiple instances",
+      "redis_migration_assistance": "Professional help migrating from other caching solutions to Redis",
+      "redis_optimization": "Memory optimization and eviction policies tuned for your workload",
+      "redis_plan_scaling": "Move to a larger plan when your application needs more memory",
+      "redis_redis_modules_support": "Support for RedisJSON, RediSearch, RedisTimeSeries, and other modules",
+      "redis_security_compliance": "Encryption and access controls.",
+      "redis_technical_support": "Redis experts available to assist with any caching or database issues",
+      "rust_24_7_technical_support": "Expert Rust server administrators available to help at all times",
+      "rust_automatic_install": "Get your Rust server online in minutes with our streamlined installation",
+      "satisfactory_24_7_technical_support": "Expert Satisfactory server administrators available to help at all times",
+      "satisfactory_automatic_install": "Get your Satisfactory server online in minutes with our streamlined installation",
+      "satisfactory_optimization": "Server configurations optimized for large factories and stability",
+      "satisfactory_save_file_upload": "Upload existing saves to continue building your factory",
+      "save_backup_system": "Protect your factory with frequent automated backups and easy restoration",
+      "scp5k_24_7_technical_support": "Expert SCP: 5K server administrators available to help at all times",
+      "scp5k_automatic_install": "Get your SCP: 5K server online in minutes with our streamlined installation",
+      "scp5k_custom_settings": "Configure game settings and scenarios for your team",
+      "scp5k_optimization": "Server configurations optimized for tactical gameplay",
+      "scpsl_24_7_technical_support": "Expert SCP:SL server administrators available to help at all times",
+      "scpsl_automatic_install": "Get your SCP:SL server online in minutes with our streamlined installation",
+      "scum_24_7_technical_support": "Expert SCUM server administrators available to help at all times",
+      "scum_automatic_install": "Get your SCUM server online in minutes with our streamlined installation",
+      "scum_mod_support": "Install mods to customize your survival experience",
+      "security_compliance": "Encryption at rest and in transit.",
+      "sonsoftheforest_24_7_technical_support": "Expert Sons of the Forest server administrators available to help at all times",
+      "sonsoftheforest_automatic_install": "Get your Sons of the Forest server online in minutes with our streamlined installation",
+      "sonsoftheforest_save_management": "Easy save game management and restoration tools",
+      "spaceengineers_24_7_technical_support": "Expert Space Engineers server administrators available to help at all times",
+      "spaceengineers_automatic_install": "Get your Space Engineers server online in minutes with our streamlined installation",
+      "spaceengineers_optimization": "Server configurations optimized for physics simulation and stability",
+      "squad_24_7_technical_support": "Expert Squad server administrators available to help at all times",
+      "squad_admin_tools": "Admin tools for managing 100-player battles.",
+      "squad_automatic_install": "Get your Squad server online in minutes with our streamlined installation",
+      "squad_layer_rotation": "Configure map and mode rotation for your server",
+      "squad_mod_support": "Install custom maps and mods from the Workshop",
+      "squad_optimization": "Server configurations optimized for large-scale tactical battles",
+      "starbound_24_7_technical_support": "Expert Starbound server administrators available to help at all times",
+      "starbound_automatic_install": "Get your Starbound server online in minutes with our streamlined installation",
+      "starbound_mod_support": "Install Steam Workshop mods to enhance your adventures",
+      "starbound_universe_backup_system": "Protect your universe with frequent automated backups and easy restoration",
+      "stardewvalley_24_7_technical_support": "Expert Stardew Valley server administrators available to help at all times",
+      "stardewvalley_automatic_install": "Get your Stardew Valley server online in minutes with our streamlined installation",
+      "stardewvalley_mod_support": "Install SMAPI mods to enhance your farming experience",
+      "stardewvalley_optimization": "Server settings tuned for co-op farming sessions.",
+      "stardewvalley_save_backup_system": "Protect your farm with frequent automated backups and easy restoration",
+      "stormworks_24_7_technical_support": "Expert Stormworks server administrators available to help at all times",
+      "stormworks_automatic_install": "Get your Stormworks server online in minutes with our streamlined installation",
+      "stormworks_optimization": "Server configurations optimized for physics simulation synchronization",
+      "stormworks_save_game_support": "Upload and manage your mission progress with ease",
+      "stormworks_workshop_support": "Use Steam Workshop vehicles and addons on your server",
+      "survival_mod_support": "Install mods to enhance your survival experience",
+      "terraria_24_7_technical_support": "Expert Terraria server administrators available to help at all times",
+      "terraria_automatic_install": "Get your Terraria server online in minutes with our streamlined installation",
+      "terraria_tmodloader_support": "Install tModLoader and mods like Calamity for enhanced gameplay",
+      "tf2_24_7_technical_support": "Expert TF2 server administrators available to help at all times",
+      "tf2_automatic_install": "Get your TF2 server online in minutes with our streamlined installation",
+      "tf2_optimization": "Server configurations optimized for competitive and casual gameplay",
+      "tf2_sourcemod_support": "Install SourceMod and plugins to enhance your server",
+      "unturned_24_7_technical_support": "Expert Unturned server administrators available to help at all times",
+      "unturned_automatic_install": "Get your Unturned server online in minutes with our streamlined installation",
+      "unturned_workshop_mod_support": "Browse and install Steam Workshop mods with a few simple clicks",
+      "valheim_24_7_technical_support": "Expert Valheim server administrators available to help at all times",
+      "valheim_automatic_install": "Get your Valheim server online in minutes with our streamlined installation",
+      "valheim_mod_support": "Install Valheim Plus and BepInEx mods to enhance gameplay",
+      "vintagestory_24_7_technical_support": "Expert Vintage Story server administrators available to help at all times",
+      "vintagestory_automatic_install": "Get your Vintage Story server online in minutes with our streamlined installation",
+      "vrising_24_7_technical_support": "Expert V Rising server administrators available to help at all times",
+      "vrising_automatic_install": "Get your V Rising server online in minutes with our streamlined installation",
+      "vrising_custom_game_settings": "Configure PvP, PvE, and other game rules to your liking",
+      "vrising_world_backup_system": "Protect your castle with frequent automated backups and easy restoration",
+      "website_ddos_protection": "Filtering helps reduce the impact of malicious attacks",
+      "wordpress_24_7_support": "Our WordPress experts are available to help whenever you need assistance",
+      "wordpress_automatic_installation": "Set up WordPress automaticly with our streamlined installation process",
+      "wordpress_automatic_updates": "Keep your WordPress installation secure with automatic core updates",
+      "wordpress_free_website_migration": "We'll transfer your existing WordPress site to our platform at no cost",
+      "world_backup_system": "Protect your server with frequent automated backups and easy restoration"
+    },
+    "minecraft_budget_description": "Just getting started or running a small server? Our entry RAM plans start at $1.49/mo, or talk to our team about the cheapest setup for your needs.",
+    "discord_runtimes": {
+      "nodejs": "JavaScript runtime for Discord bots",
+      "python": "Popular language for Discord bot development",
+      "java": "JVM language for Discord bots"
+    },
+    "hardware": {
+      "description": "AMD Ryzen 9 9950X3D powers our standard application and game server nodes. The specs shown are for the full processor. Your plan determines how many CPU threads your server gets.",
+      "boost": {
+        "title": "Up to 5.7 GHz boost",
+        "description": "Allocated CPU threads run on cores that boost up to 5.7 GHz, suited to single-threaded game loops and plugins."
+      },
+      "cache": {
+        "title": "3D V-Cache",
+        "description": "64 MB of cache stacked on the die keeps world state next to the cores, so tick rate holds with a full server."
+      },
+      "platform": {
+        "title": "One standard platform",
+        "description": "All plans use the same high-performance processor. Higher plans include more CPU threads."
+      },
+      "memory_description": "High-bandwidth memory on standard nodes",
+      "storage_description": "Fast world loads, saves and backups",
+      "network_description": "Uplinks on every node",
+      "protection_description": "Included with every server",
+      "cache_description": "Includes 64 MB 3D V-Cache"
+    },
+    "marketplace": {
+      "description": "Deploy your favorite applications with one click. Optimized configurations and automatic updates included.",
+      "og_description": "Reliable servers, fast support, and server locations worldwide at a fair price."
+    },
+    "features_description": "Check out what we have in store for you.",
+    "server_types_description": "We support a wide range of server types that can be easily installed on our panel."
   },
   "dedicated": {
     "metadata": {
@@ -294,7 +789,35 @@
       "subtitle": "Deploy a dedicated server in minutes. Need help choosing? Our team can assist.",
       "deploy_now": "Deploy Now",
       "talk_to_sales": "Talk to Sales"
-    }
+    },
+    "features": {
+      "ddos": {
+        "title": "DDoS Protection",
+        "description": "Over 30 Tbps volumetric scrubbing capacity with support for custom XDP/eBPF filters"
+      },
+      "install": {
+        "title": "15-Minute Setup",
+        "description": "Automatic provisioning with our automated deployment system"
+      },
+      "console": {
+        "title": "Full Root Access",
+        "description": "Complete control over your server configuration and software"
+      },
+      "config": {
+        "title": "Custom Config",
+        "description": "Customize hardware specifications to match your needs"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Priority technical support available around the clock"
+      },
+      "network": {
+        "title": "Premium Network",
+        "description": "Multi-homed Tier-1 connectivity with global peering relationships"
+      }
+    },
+    "features_description": "Every server includes these features at no extra cost",
+    "cta_description": "Dedicated servers are our top tier. For a lighter, cheaper option, see our VPS plans or talk to our team."
   },
   "vps": {
     "metadata": {
@@ -305,6 +828,31 @@
         "virtual private server",
         "KVM VPS"
       ]
+    },
+    "faqs": [
+      {
+        "question": "What hardware powers Performance VPS plans?",
+        "answer": "AMD Ryzen 9 9950X3D processor paired with DDR5 memory and NVMe storage is our standard Performance VPS node configuration. This combination delivers fast per-core performance and low latency for demanding workloads."
+      },
+      {
+        "question": "What hardware powers Value VPS plans?",
+        "answer": "Dual AMD EPYC or dual Intel Xeon Gold processors paired with DDR4 memory and SSD storage are typical of our Value VPS nodes. We use enterprise processors from 2017 to 2026, with the exact model depending on availability."
+      },
+      {
+        "question": "What is the difference between Performance and Value VPS?",
+        "answer": "Choose Performance VPS for applications that benefit from fast individual cores and low latency. Value VPS gives you more vCPUs and memory for the same budget, making it a good fit for general-purpose workloads."
+      },
+      {
+        "question": "What memory and storage does each VPS series use?",
+        "answer": "DDR5 memory and NVMe storage are standard on Performance VPS nodes. DDR4 memory and SSD storage are standard on Value VPS nodes."
+      }
+    ],
+    "hero_description": "Enterprise-grade virtual private servers with cutting-edge hardware, lightning-fast storage, and 24/7 expert support.",
+    "cta_description": "Our Performance series is tuned for demanding workloads. On a tighter budget? Talk to our team, or switch to the Value series in the configurator above.",
+    "support_failover": "24/7 support | Failover options",
+    "series": {
+      "value": "Enterprise corporate-grade processors at competitive prices",
+      "performance": "Latest-generation processors for exceptional per-core performance"
     }
   },
   "storage": {
@@ -383,7 +931,9 @@
   },
   "locations": {
     "title": "Our Locations",
-    "description": "ForestRacks operates globally..."
+    "description": "ForestRacks operates globally...",
+    "availability_zone_notice": "Locations are availability zones. Your server will be placed in a city like {primary} or {secondary} and may be moved between data centers based on availability and latency monitoring.",
+    "network_monitoring": "Network Monitoring"
   },
   "leftbar": {
     "getting_started": "Getting Started",

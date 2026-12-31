@@ -121,7 +121,30 @@
     "enterprise_hosting": "Infraestrutura Empresarial e Serviços Gerenciados",
     "contact_sales": "Contatar Vendas",
     "hero_description": "Hospedagem, serviços gerenciados e infraestrutura sob medida com confiança global para empresas e provedores de serviços gerenciados. Projetados em torno dos seus requisitos de desempenho, disponibilidade e conformidade, com a satisfação do cliente no centro de tudo o que fazemos.",
-    "start_journey": "Comece Sua Jornada Hoje"
+    "start_journey": "Comece Sua Jornada Hoje",
+    "features": {
+      "compliance": {
+        "title": "Conformidade e soluções personalizadas",
+        "description": "Serviços gerenciados, infraestrutura personalizada e consultoria para suas necessidades de segurança, conformidade e negócios."
+      },
+      "optimization": {
+        "title": "Desempenho e disponibilidade",
+        "description": "Hardware moderno de alto desempenho com monitoramento contínuo de desempenho, disponibilidade e tempo de atividade."
+      },
+      "hardware": {
+        "title": "Estabilidade da infraestrutura",
+        "description": "Opções de failover de alta disponibilidade e backups diários para expansão entre data centers e recuperação de interrupções."
+      },
+      "install": {
+        "title": "Controle da implantação",
+        "description": "Gerencie o provisionamento, os recursos e as operações com controle direto da infraestrutura e das implantações."
+      },
+      "network": {
+        "title": "Peering e conectividade",
+        "description": "O peering nos principais pontos de troca de tráfego reduz a latência entre suas aplicações e provedores de rede externos."
+      }
+    },
+    "features_description": "De aplicações individuais a ambientes dedicados, apoiamos suas operações com infraestrutura monitorada, conectividade direta e controle da implantação."
   },
   "docs": {
     "on_this_page": "Nesta página",
@@ -193,13 +216,13 @@
         "player_slots_q": "Vocês limitam os slots de jogadores?",
         "player_slots_a": "A contagem de jogadores depende do seu plano. Embora você possa alterar o limite para qualquer valor suportado pelo jogo, nossos planos básicos suportam menos jogadores, enquanto os planos premium podem lidar com mais jogadores.",
         "uptime_q": "Os servidores ficam online 24/7?",
-        "uptime_a": "Sim, todos os servidores operam em datacenters confiáveis com nossa garantia de uptime, independentemente do seu plano.",
+        "uptime_a": "Os servidores de jogos são projetados para funcionar 24 horas por dia. Em caso de interrupção, podemos restaurar seu servidor em outro nó.",
         "custom_start_q": "Posso usar meu próprio arquivo de inicialização?",
         "custom_start_a": "Sim, você pode fazer upload e executar executáveis personalizados através do nosso painel de controle para personalização completa do servidor.",
         "backups_q": "Backups estão incluídos?",
         "backups_a": "Sim, os servidores incluem múltiplos slots de backup e você pode configurar o agendamento de backups no painel para salvar uma cópia do seu servidor diariamente.",
         "hardware_q": "Qual hardware vocês usam?",
-        "hardware_a": "Todo servidor de jogos roda em um processador AMD Ryzen 9 9950X3D: 16 núcleos, até 5,7 GHz de boost e 128 MB de cache L3 com 3D V-Cache. Cada nó o combina com memória DDR5, armazenamento NVMe e conectividade de fibra de 10Gbps ou mais. Os recursos de CPU são alocados por plano, e cada plano informa os threads de CPU incluídos.",
+        "hardware_a": "Um processador AMD Ryzen 9 9950X3D (16 núcleos, frequência de boost de até 5,7 GHz e 128 MB de cache L3 com 3D V-Cache) combinado com memória DDR5, armazenamento NVMe e conexão de fibra de pelo menos 10 Gbps é a configuração padrão dos nossos nós de servidores de jogos. CPU são alocados por plano, e cada plano informa os threads de CPU incluídos.",
         "plan_change_q": "Posso mudar meu plano depois?",
         "plan_change_a": "Sim, você pode fazer upgrade ou downgrade do seu plano de servidor a qualquer momento pelo painel de faturamento com apenas alguns cliques.",
         "unmetered_q": "Como os recursos ilimitados ou não especificados são tratados?",
@@ -252,6 +275,218 @@
       "monthly": "Mensal",
       "quarterly": "Trimestral",
       "annually": "Anual"
+    },
+    "hardware": {
+      "description": "O AMD Ryzen 9 9950X3D equipa nossos nós padrão de aplicações e servidores de jogos. As especificações são do processador completo. Seu plano determina quantos threads de CPU o servidor recebe.",
+      "boost": {
+        "title": "Boost de até 5,7 GHz",
+        "description": "Os threads alocados usam núcleos que chegam a 5,7 GHz, adequados para ciclos de jogo e plugins que usam um único thread."
+      },
+      "cache": {
+        "title": "3D V-Cache",
+        "description": "Os 64 MB de cache empilhados no chip mantêm o estado do mundo próximo aos núcleos para estabilizar a taxa de ticks com o servidor cheio."
+      },
+      "platform": {
+        "title": "Uma plataforma padrão",
+        "description": "Todos os planos usam o mesmo processador de alto desempenho. Planos superiores incluem mais threads de CPU."
+      },
+      "memory_description": "Memória de alta largura de banda nos nós padrão",
+      "storage_description": "Carregamento, salvamento e backups rápidos dos mundos",
+      "network_description": "Links de saída em cada nó",
+      "protection_description": "Incluído em todos os servidores",
+      "cache_description": "Inclui 64 MB de 3D V-Cache"
+    },
+    "configuration": {
+      "game_location": "Escolha a melhor localização para você e seus jogadores!",
+      "server_software": "Selecione o software de servidor de sua preferência",
+      "discord_location": "Escolha o local com menor latência para a API do Discord!",
+      "bot_language": "Selecione a linguagem de programação do seu bot",
+      "database_location": "Escolha a melhor localização para seu banco de dados!",
+      "server_release": "Selecione o tipo de versão do servidor",
+      "select_option": "Selecione uma opção"
+    },
+    "marketplace": {
+      "description": "Implante seus aplicativos favoritos com um clique. Configurações otimizadas e atualizações automáticas incluídas.",
+      "og_description": "Servidores confiáveis, suporte rápido e locais no mundo todo por um preço justo."
+    },
+    "features_description": "Confira o que oferecemos.",
+    "server_types_description": "Instale facilmente diversos tipos de servidores pelo nosso painel.",
+    "minecraft_budget_description": "Está começando ou usa um servidor pequeno? Nossos planos de RAM básicos custam a partir de US$ 1,49 por mês. Fale com a equipe para encontrar a opção mais econômica.",
+    "discord_runtimes": {
+      "nodejs": "Ambiente de execução JavaScript para bots do Discord",
+      "python": "Linguagem popular para desenvolver bots do Discord",
+      "java": "Linguagem JVM para bots do Discord"
+    },
+    "feature_descriptions": {
+      "admin_tools": "Ferramentas para gerenciar jogadores e configurações do servidor",
+      "ddos_protection": "A filtragem DDoS ajuda a reduzir o impacto de ataques",
+      "real_time_console": "Acesso completo ao console para monitorar e gerenciar o servidor de qualquer lugar",
+      "world_backup_system": "Proteja o servidor com backups automáticos frequentes e restauração fácil",
+      "game_optimization": "Configurações ajustadas a cada jogo para manter a taxa de ticks estável sob carga.",
+      "rcon_access": "Acesso RCON completo para monitorar e gerenciar o servidor de qualquer lugar",
+      "mod_support": "Integração completa com Steam Workshop para facilitar a gestão de mods",
+      "database_infrastructure": "Cuidamos do hardware e do sistema host. Você gerencia o banco de dados e seus dados",
+      "plan_scaling": "Mude para um plano maior quando o banco de dados precisar de mais recursos",
+      "host_monitoring": "Monitoramos a infraestrutura do host 24 horas por dia",
+      "security_compliance": "Criptografia em repouso e em trânsito.",
+      "optimization": "Ajuste consultas e índices à carga de trabalho.",
+      "file_manager": "Navegue, envie e configure arquivos com poucos cliques.",
+      "daily_backups": "Backups diários automáticos do site. Guarde também uma cópia dos dados importantes",
+      "website_ddos_protection": "A filtragem ajuda a reduzir o impacto de ataques maliciosos",
+      "minecraft_ddos_protection": "A filtragem DDoS incluída ajuda a reduzir o impacto de ataques.",
+      "minecraft_modern_hardware": "Armazenamento NVMe e RAM DDR5."
+    },
+    "catalog": {
+      "minecraft": {
+        "description": "Hospedagem premium de Minecraft Java com configuração automática, mods Bukkit, Spigot, Paper e Forge, proteção DDoS e backups automáticos."
+      },
+      "wordpress": {
+        "description": "CMS popular para sites e blogs"
+      },
+      "discord-bot": {
+        "description": "Hospedagem de bots do Discord em várias linguagens"
+      },
+      "mariadb": {
+        "description": "Banco de dados relacional aprimorado e compatível com MySQL"
+      },
+      "postgres": {
+        "description": "Banco de dados relacional avançado de código aberto"
+      },
+      "redis": {
+        "description": "Banco de dados em memória para cache, pares chave-valor e aplicações em tempo real"
+      },
+      "rust": {
+        "description": "Servidores dedicados premium de Rust com mods Oxide e Carbon, limpezas programadas, acesso RCON e proteção DDoS."
+      },
+      "hytale": {
+        "description": "Servidores dedicados de Hytale com mods e ferramentas de conteúdo personalizado para aventuras e criação em blocos."
+      },
+      "unturned": {
+        "description": "Servidores dedicados de Unturned com mods do Workshop, mapas personalizados e desempenho estável para aventuras gratuitas de sobrevivência zumbi."
+      },
+      "scpsl": {
+        "description": "Servidores de SCP: Secret Laboratory com plugins EXILED, configurações personalizadas e desempenho otimizado para terror multijogador."
+      },
+      "minecraftbedrock": {
+        "description": "Servidores de Minecraft Bedrock com jogo entre Xbox, PlayStation, Nintendo Switch, dispositivos móveis e Windows, complementos e configuração automática."
+      },
+      "pavlov": {
+        "description": "Servidores dedicados de Pavlov VR com mapas personalizados, modos de jogo e baixa latência para combates em realidade virtual."
+      },
+      "custom-website": {
+        "description": "Hospedagem de sites sob medida para projetos únicos"
+      },
+      "eco": {
+        "description": "Servidores dedicados de Eco com mods, sistemas econômicos e desempenho otimizado para construir uma civilização com consequências ecológicas reais."
+      },
+      "arma3": {
+        "description": "Servidores dedicados de Arma 3 com amplo suporte a mods, arquivos de missão e hardware potente para simulação militar realista."
+      },
+      "7daystodie": {
+        "description": "Servidores dedicados de 7 Days to Die com mods, otimização para a lua de sangue e hardware potente para construir bases e sobreviver."
+      },
+      "beamng": {
+        "description": "Servidores dedicados de BeamMP com mods de veículos, mapas personalizados e física de corpos deformáveis otimizada para dirigir em grupo."
+      },
+      "dayz": {
+        "description": "Servidores dedicados de DayZ com mods, missões personalizadas e hardware potente para a sobrevivência pós-apocalíptica."
+      },
+      "empyrion": {
+        "description": "Servidores de Empyrion Galactic Survival com cenários, projetos compartilhados e desempenho otimizado para explorar o espaço e construir bases."
+      },
+      "groundbranch": {
+        "description": "Servidores dedicados de Ground Branch com missões personalizadas e configurações de armas."
+      },
+      "insurgency": {
+        "description": "Servidores dedicados de Insurgency Sandstorm com mods e modos personalizados."
+      },
+      "openttd": {
+        "description": "Servidores dedicados de OpenTTD com suporte a NewGRF e mapas grandes."
+      },
+      "scum": {
+        "description": "Servidores dedicados de SCUM com simulação de metabolismo e geração de veículos."
+      },
+      "sonsoftheforest": {
+        "description": "Servidores dedicados de Sons of the Forest com mods, salvamento automático e hardware potente para terror cooperativo."
+      },
+      "stormworks": {
+        "description": "Servidores de Stormworks Build and Rescue com Workshop, missões personalizadas e sincronização de física otimizada para simulação de veículos em grupo."
+      },
+      "projectzomboid": {
+        "description": "Servidores dedicados de Project Zomboid com mods do Steam Workshop, opções de sandbox e desempenho otimizado para sobreviver aos zumbis."
+      },
+      "palworld": {
+        "description": "Servidores dedicados de Palworld com muita RAM, salvamento automático e desempenho otimizado para capturar criaturas e construir bases em grupo."
+      },
+      "vintagestory": {
+        "description": "Servidores dedicados de Vintage Story com mods, estabilidade temporal e desempenho otimizado para sobreviver na natureza."
+      },
+      "cs16": {
+        "description": "Servidores dedicados de Counter-Strike 1.6 com AMX Mod X, mapas personalizados e ping baixo para competições clássicas."
+      },
+      "ark": {
+        "description": "Servidores dedicados de ARK com mods, clusters e hardware potente para domar dinossauros e lutar em guerras tribais."
+      },
+      "arkascended": {
+        "description": "Servidores dedicados de ARK: Survival Ascended com mods, clusters e hardware potente para domar dinossauros e lutar em guerras tribais."
+      },
+      "tf2": {
+        "description": "Servidores dedicados de TF2 com plugins SourceMod, mapas personalizados e ping baixo para partidas competitivas e casuais."
+      },
+      "valheim": {
+        "description": "Servidores dedicados de Valheim com mods BepInEx, backups automáticos e baixa latência para aventuras vikings."
+      },
+      "barotrauma": {
+        "description": "Servidores dedicados de Barotrauma com mods, submarinos personalizados e desempenho otimizado para terror cooperativo."
+      },
+      "gmod": {
+        "description": "Servidores dedicados de GMod com complementos do Workshop e modos personalizados como DarkRP e TTT."
+      },
+      "cs2": {
+        "description": "Servidores dedicados de Counter-Strike 2 com otimização para Source 2, mapas do Workshop e alta taxa de ticks para competições."
+      },
+      "luanti": {
+        "description": "Servidores dedicados de Luanti com mods, jogos personalizados e desempenho estável para aventuras de voxels de código aberto."
+      },
+      "spaceengineers": {
+        "description": "Servidores dedicados de Space Engineers com mods, física otimizada e hardware potente para construir espaçonaves e explorar o espaço."
+      },
+      "terraria": {
+        "description": "Servidores dedicados de Terraria com tModLoader, backups automáticos e desempenho otimizado para aventuras multijogador."
+      },
+      "satisfactory": {
+        "description": "Servidores dedicados de Satisfactory com gestão de jogos salvos, mods e hardware potente para construir fábricas em equipe."
+      },
+      "necesse": {
+        "description": "Servidores dedicados de Necesse com mods, gestão de assentamentos e desempenho otimizado para sobrevivência e criação em grupo."
+      },
+      "stardewvalley": {
+        "description": "Servidores dedicados de Stardew Valley com mods SMAPI, fazendas cooperativas salvas e desempenho estável para jogar em grupo."
+      },
+      "scp5k": {
+        "description": "Servidores dedicados de SCP: 5K com cenários personalizados, equipamentos táticos e desempenho otimizado para operações de terror em equipe."
+      },
+      "vrising": {
+        "description": "Servidores dedicados de V Rising com castelos personalizáveis e modos PvP/PvE para construir um império vampírico."
+      },
+      "conanexiles": {
+        "description": "Servidores dedicados de Conan Exiles com mods do Steam Workshop, controles administrativos e desempenho otimizado para sobrevivência extrema."
+      },
+      "factorio": {
+        "description": "Servidores multijogador de Factorio com mods, salvamento automático e hardware potente para grandes projetos de automação."
+      },
+      "astroneer": {
+        "description": "Servidores dedicados de Astroneer com deformação de terreno sincronizada, jogo multiplataforma e desempenho otimizado para explorar o espaço em equipe."
+      },
+      "starbound": {
+        "description": "Servidores dedicados de Starbound com mods, backups automáticos do universo e desempenho otimizado para aventuras interestelares."
+      },
+      "squad": {
+        "description": "Servidores dedicados de Squad para 100 jogadores com RCON e camadas personalizadas para combate militar tático."
+      },
+      "ats": {
+        "description": "Servidores de comboio de American Truck Simulator com TruckersMP, ProMods e desempenho estável para dirigir em grupo."
+      }
     }
   },
   "dedicated": {
@@ -294,7 +529,35 @@
       "subtitle": "Implante seu servidor dedicado de alto desempenho em minutos. Precisa de ajuda para escolher? Nossos especialistas estão aqui para ajudar.",
       "deploy_now": "Implantar Agora",
       "talk_to_sales": "Falar com Vendas"
-    }
+    },
+    "features": {
+      "ddos": {
+        "title": "Proteção DDoS",
+        "description": "Capacidade de filtragem volumétrica acima de 30 Tbps com filtros XDP/eBPF personalizados"
+      },
+      "install": {
+        "title": "Configuração em 15 minutos",
+        "description": "Provisionamento automático com nosso sistema de implantação"
+      },
+      "console": {
+        "title": "Acesso root completo",
+        "description": "Controle total da configuração e do software do servidor"
+      },
+      "config": {
+        "title": "Configuração personalizada",
+        "description": "Personalize o hardware conforme suas necessidades"
+      },
+      "support": {
+        "title": "Suporte 24/7",
+        "description": "Suporte técnico prioritário 24 horas por dia"
+      },
+      "network": {
+        "title": "Rede premium",
+        "description": "Conexões com várias operadoras Tier 1 e peering global"
+      }
+    },
+    "features_description": "Cada servidor inclui esses recursos sem custo adicional",
+    "cta_description": "Servidores dedicados são nossa opção mais avançada. Para uma solução mais leve e econômica, consulte os planos VPS ou fale com nossa equipe."
   },
   "vps": {
     "metadata": {
@@ -305,6 +568,31 @@
         "servidor privado virtual",
         "KVM VPS"
       ]
+    },
+    "faqs": [
+      {
+        "question": "Qual hardware é usado nos planos Performance VPS?",
+        "answer": "Um processador AMD Ryzen 9 9950X3D combinado com memória DDR5 e armazenamento NVMe é a configuração padrão dos nossos nós Performance VPS. Essa combinação oferece alto desempenho por núcleo e baixa latência para cargas exigentes."
+      },
+      {
+        "question": "Qual hardware é usado nos planos Value VPS?",
+        "answer": "Dois processadores AMD EPYC ou dois Intel Xeon Gold com memória DDR4 e armazenamento SSD são comuns nos nossos nós Value VPS. Usamos processadores corporativos de 2017 a 2026, conforme a disponibilidade de cada modelo."
+      },
+      {
+        "question": "Qual é a diferença entre Performance VPS e Value VPS?",
+        "answer": "Escolha Performance VPS para aplicações que se beneficiam de núcleos rápidos e baixa latência. Value VPS oferece mais vCPUs e memória pelo mesmo orçamento, ideal para tarefas de uso geral."
+      },
+      {
+        "question": "Que memória e armazenamento cada série VPS usa?",
+        "answer": "Memória DDR5 e armazenamento NVMe são padrão nos nós Performance VPS. Os nós Value VPS usam memória DDR4 e armazenamento SSD como padrão."
+      }
+    ],
+    "hero_description": "Servidores virtuais privados de nível empresarial com hardware de ponta, armazenamento ultrarrápido e suporte especializado 24 horas por dia.",
+    "cta_description": "A série Performance foi projetada para cargas exigentes. Com orçamento reduzido, fale com a nossa equipe ou escolha a série Value no configurador acima.",
+    "support_failover": "Suporte 24/7 | Opções de failover",
+    "series": {
+      "value": "Processadores empresariais a preços competitivos",
+      "performance": "Processadores de última geração com alto desempenho por núcleo"
     }
   },
   "storage": {
@@ -383,7 +671,9 @@
   },
   "locations": {
     "title": "Nossas Localizações",
-    "description": "A ForestRacks opera globalmente..."
+    "description": "A ForestRacks opera globalmente...",
+    "availability_zone_notice": "As localizações são zonas de disponibilidade. Seu servidor ficará em uma cidade como {primary} ou {secondary} e poderá ser transferido entre data centers conforme a disponibilidade e a latência medida.",
+    "network_monitoring": "Monitoramento da rede"
   },
   "leftbar": {
     "getting_started": "Começando",
